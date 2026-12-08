@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Self-stabilizing algorithms meet quantum: an early map — Quantum Notes</title>
+  <meta name="description" content="A map of quantum self-stabilization: distributed token rings, self-stabilizing measurement, QKD phase decoders, subspace correction, self-correcting memories, and terminology caveats.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/notes/quantum-self-stabilization.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Self-stabilizing algorithms meet quantum: an early map — Quantum Notes">
+  <meta property="og:description" content="A map of quantum self-stabilization: distributed token rings, self-stabilizing measurement, QKD phase decoders, subspace correction, self-correcting memories, and terminology caveats.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/notes/quantum-self-stabilization.html">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Self-stabilizing algorithms meet quantum: an early map — Quantum Notes">
+  <meta name="twitter:description" content="A map of quantum self-stabilization: distributed token rings, self-stabilizing measurement, QKD phase decoders, subspace correction, self-correcting memories, and terminology caveats.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="../css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="notes">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="progress-bar" data-progress aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="../index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="../research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="../notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="../publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="../providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="../about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="../about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+          <a href="../notes.html">Notes</a><span aria-hidden="true">/</span>
+          <span>Self-stabilization</span>
+        </nav>
+        <div class="note-card__top">
+          <span class="note-tag">Self-stabilization</span>
+        </div>
+        <h1>Self-stabilizing algorithms meet quantum: an early map</h1>
+        <p class="article-deck">Only a handful of papers connect self-stabilization with quantum systems, and they mean different things by it. Here is how the pieces fit.</p>
+        <div class="article-meta">
+          <time datetime="2026-11-28">28 November 2026</time>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>Rizal</span>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>9 min read</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-wrap">
+      <article class="article-body" data-article-body>
+        <p>
+          Self-stabilization is a distributed-computing idea: a system should recover a legal
+          configuration from any initial state, without an external reset, and tolerate transient
+          faults. Quantum self-stabilization is not yet a settled field. The literature uses the term
+          for distributed algorithms, measurement feedback, decoder control, and self-correcting
+          memories, which are related but not the same.
+        </p>
+
+        <h2 id="meaning">What self-stabilization means</h2>
+        <p>
+          A classical self-stabilizing algorithm has two properties: it eventually reaches a legal
+          configuration, and once there it stays there until another fault occurs. The appeal is
+          fault tolerance without a privileged initial state. In a quantum network, the analogue would
+          be a protocol that restores the required correlations even if the starting state or some
+          stored entanglement is corrupted.
+        </p>
+
+        <h2 id="token">The quantum token ring</h2>
+        <p>
+          Jiang’s 2022 paper is the clearest direct match in this collection. It constructs n-qubit
+          entangled states from a self-stabilizing token-ring algorithm and implements the circuits on
+          the IBM Quantum Experience platform. The token circulates in a quantum network, and the
+          resulting distributed quantum computing system is designed to tolerate transient faults such
+          as occasional errors in the entangled states.
+        </p>
+        <p>
+          The contribution is conceptual as much as experimental: it shows how a classical
+          self-stabilizing control pattern can be lifted into a quantum circuit. It is, by the author’s
+          own framing, a first attempt rather than a mature protocol.
+        </p>
+
+        <h2 id="adjacent">Adjacent meanings</h2>
+        <h3>Self-stabilizing measurement</h3>
+        <p>
+          Vinjanampathy proposes a measurement protocol for noisy qubits that combines rapid
+          purification in a rotating frame with Bayesian frequency estimation. The estimate is
+          periodically updated, and the updated estimate improves the purification. The system
+          stabilizes the qubit while estimating phase — a control loop, not a distributed algorithm.
+        </p>
+
+        <h3>Self-stabilizing phase decoding</h3>
+        <p>
+          Xu et al. present a self-stabilizing phase decoder for quantum key distribution. The goal is
+          to hold the decoder at its operating point despite drift. Again, the emphasis is on control
+          and hardware stability rather than convergence from an arbitrary network state.
+        </p>
+
+        <h3>Subspace correction</h3>
+        <p>
+          Pawlak et al. construct stabilizer measurements for constraint-satisfying subspaces and use
+          them to detect violations and recover the state. They describe the procedure as a quantum
+          analogue of partial rejection sampling. This is algorithmic recovery inside a quantum state,
+          closer to error correction than to distributed self-stabilization.
+        </p>
+
+        <h3>Self-correcting memories</h3>
+        <p>
+          Bombin et al. study local quantum Hamiltonian models that act as self-correcting quantum
+          memories. They give conditions for topological stabilizer codes to resist thermal noise. This
+          is the hardware/memory end of the spectrum: the system stabilizes itself through its energy
+          landscape, not through a message-passing algorithm.
+        </p>
+
+        <h3>A 2025 preprint to treat cautiously</h3>
+        <p>
+          Short’s 2025 Zenodo preprint proposes an iterative “self-stabilising” quantum error-correction
+          scheme without extra qubits and reports perfect correction up to 32 qubits on IBM hardware.
+          Those claims have not been peer reviewed. I include it because it is directly on-topic, but I
+          would not build on it without independent replication.
+        </p>
+
+        <h2 id="taxonomy">A small taxonomy</h2>
+        <table class="data-table">
+          <caption>“Self-stabilizing” is doing different work in each row. The layer is more informative than the label.</caption>
+          <thead>
+            <tr><th>Work</th><th>Meaning of self-stabilizing</th><th>Layer</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Jiang 2022</td><td>Token circulation converges and tolerates transient faults</td><td>Distributed algorithm / network</td></tr>
+            <tr><td>Vinjanampathy 2014</td><td>Measurement feedback stabilizes a noisy qubit</td><td>Control / metrology</td></tr>
+            <tr><td>Xu et al. 2020</td><td>Phase decoder holds its operating point</td><td>Hardware / control</td></tr>
+            <tr><td>Pawlak et al. 2023</td><td>Stabilizer measurements recover a constraint subspace</td><td>Algorithm / error correction</td></tr>
+            <tr><td>Bombin et al. 2013</td><td>Memory resists thermal noise through its Hamiltonian</td><td>Hardware / memory</td></tr>
+            <tr><td>Short 2025</td><td>Iterative self-balancing QEC (unverified)</td><td>Error correction</td></tr>
+          </tbody>
+        </table>
+
+        <div class="callout">
+          <span class="callout__label">Terminology warning</span>
+          <p>
+            Do not conflate distributed self-stabilization, feedback stabilization, and
+            self-correcting memories. They share a word, not a formalism. A paper that uses one meaning
+            may have little to say about the others.
+          </p>
+        </div>
+
+        <h2 id="open">Open questions</h2>
+        <ul>
+          <li>What is the right fault model for a quantum self-stabilizing distributed algorithm?</li>
+          <li>How should stabilization compose with quantum error correction and entanglement distillation?</li>
+          <li>Can convergence and safety properties be verified for quantum protocols at scale?</li>
+          <li>What does a fair comparison between a self-stabilizing quantum protocol and a classical control loop look like?</li>
+          <li>Is there a useful notion of self-stabilization for logical qubits, rather than physical network tokens?</li>
+        </ul>
+        <p>
+          The area is small enough that a careful paper could define it. The most valuable next step is
+          probably not another protocol, but a shared vocabulary and a set of benchmarks that make the
+          different meanings comparable.
+        </p>
+
+        <h2 id="reading">Further reading</h2>
+        <ul>
+          <li><a href="https://arxiv.org/abs/2209.11361" target="_blank" rel="noopener">Jiang, “Quantum Entanglement with Self-stabilizing Token Ring for Fault-tolerant Distributed Quantum Computing System,” arXiv:2209.11361 (2022).</a></li>
+          <li><a href="https://arxiv.org/abs/1405.7673" target="_blank" rel="noopener">Vinjanampathy, “Self-Stabilizing Measurements for Noisy Metrology,” arXiv:1405.7673 (2014).</a></li>
+          <li><a href="https://doi.org/10.3390/app10051661" target="_blank" rel="noopener">Xu et al., “A Self-Stabilizing Phase Decoder for Quantum Key Distribution,” Applied Sciences 10(5), 1661 (2020).</a></li>
+          <li><a href="https://arxiv.org/abs/2310.20191" target="_blank" rel="noopener">Pawlak et al., “Quantum Subspace Correction for Constraints,” arXiv:2310.20191 (2023).</a></li>
+          <li><a href="https://doi.org/10.1088/1367-2630/15/5/055023" target="_blank" rel="noopener">Bombin et al., “Self-correcting quantum computers,” New Journal of Physics 15, 055023 (2013).</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.14841853" target="_blank" rel="noopener">Short, “Self-stabilising Quantum Error Correction: A Novel Self-Balancing Approach,” Zenodo preprint (2025). Treat claims as unverified.</a></li>
+        </ul>
+
+        <div class="article-foot">
+          <p><strong>Built from:</strong> the papers linked under “Further reading”. Summaries and judgements are mine; source claims remain with the authors.</p>
+          <p>By Rizal · Last revised 28 November 2026</p>
+        </div>
+      </article>
+
+      <aside class="article-aside">
+        <nav class="toc" aria-label="In this note">
+          <span class="toc__label">In this note</span>
+          <ol>
+            <li><a href="#meaning">What self-stabilization means</a></li>
+            <li><a href="#token">The quantum token ring</a></li>
+            <li><a href="#adjacent">Adjacent meanings</a></li>
+            <li><a href="#taxonomy">A small taxonomy</a></li>
+            <li><a href="#open">Open questions</a></li>
+            <li><a href="#reading">Further reading</a></li>
+          </ol>
+        </nav>
+        <div class="aside-card">
+          <strong>About these notes</strong>
+          <p>Synthesis notes built from the public bibliography. Corrections and counterexamples are welcome.</p>
+          <a class="btn btn-ghost btn-sm" href="../notes.html">All field notes →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="../research.html">Research themes</a></li>
+            <li><a href="../notes.html">Field notes</a></li>
+            <li><a href="../publications.html">Publications</a></li>
+            <li><a href="../providers.html">Quantum providers</a></li>
+            <li><a href="../about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="../research.html#error-correction">Error correction</a></li>
+            <li><a href="../research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="../research.html#photonics">Photonics</a></li>
+            <li><a href="../research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

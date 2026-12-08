@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum image processing for oil palm: a five-paper reality check — Quantum Notes</title>
+  <meta name="description" content="A critical review of five papers on quantum image processing for oil palm and crop disease: QHED, QCNN, VQC, datasets, baselines, and what would count as progress.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/notes/oil-palm-quantum-imaging.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Quantum image processing for oil palm: a five-paper reality check — Quantum Notes">
+  <meta property="og:description" content="A critical review of five papers on quantum image processing for oil palm and crop disease: QHED, QCNN, VQC, datasets, baselines, and what would count as progress.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/notes/oil-palm-quantum-imaging.html">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quantum image processing for oil palm: a five-paper reality check — Quantum Notes">
+  <meta name="twitter:description" content="A critical review of five papers on quantum image processing for oil palm and crop disease: QHED, QCNN, VQC, datasets, baselines, and what would count as progress.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="../css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="notes">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="progress-bar" data-progress aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="../index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="../research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="../notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="../publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="../providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="../about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="../about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+          <a href="../notes.html">Notes</a><span aria-hidden="true">/</span>
+          <span>Agriculture</span>
+        </nav>
+        <div class="note-card__top">
+          <span class="note-tag">Agriculture</span>
+        </div>
+        <h1>Quantum image processing for oil palm: a five-paper reality check</h1>
+        <p class="article-deck">There is a real, if small, literature on quantum image processing for oil palm plantations. It is promising as a testbed — but not yet evidence of agronomic advantage.</p>
+        <div class="article-meta">
+          <time datetime="2026-12-04">4 December 2026</time>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>Rizal</span>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>10 min read</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-wrap">
+      <article class="article-body" data-article-body>
+        <p>
+          Oil palm is a high-value crop with a monitoring problem. Plantations are large, access is
+          difficult, and management decisions depend on knowing where the palms are, how healthy they
+          are, and how varieties differ. Drone imagery is an obvious input, which makes the crop a
+          natural testbed for quantum image processing.
+        </p>
+
+        <h2 id="why">Why oil palm</h2>
+        <p>
+          The relevant tasks are classic computer vision: edge detection, tree classification, maturity
+          grading, and disease or stress detection. Classical CNNs and remote-sensing pipelines already
+          perform well. A quantum method therefore has to justify itself against a strong classical
+          baseline, not against a hand-written threshold.
+        </p>
+
+        <h2 id="line">The Bengkalis line of work</h2>
+        <p>
+          Four of the five papers come from the same group at Politeknik Negeri Bengkalis, working with
+          drone images from Bengkalis Island. Read in sequence, they show a field maturing from edge
+          detection toward learned classification.
+        </p>
+
+        <h3>2022: quantum edge detection</h3>
+        <p>
+          Amirullah and Gultom apply quantum image processing to oil-palm plantation images captured
+          with a DJI Phantom 4. The focus is edge detection: can a quantum image representation and
+          circuit recover palm boundaries from aerial imagery? It is one of the earliest direct QImP
+          studies for oil palm.
+        </p>
+
+        <h3>2023: QHED versus Canny and Sobel</h3>
+        <p>
+          The follow-up compares Quantum Hadamard Edge Detection with two classical workhorses across
+          pixel resolutions. The authors report that Canny and Sobel remain faster in CPU time, while
+          QHED offers a different edge-quality trade-off and a qubit-count dependence. That is a
+          useful, unglamorous result: quantum image processing can produce edges, but speed is not its
+          selling point in this experiment.
+        </p>
+
+        <h3>2024: a quantum convolutional neural network</h3>
+        <p>
+          The group then trains a QCNN on drone images to classify oil-palm trees, reporting 94.7%
+          training accuracy and 92.5% test accuracy. This is the most conventional ML framing in the
+          set: a labeled image dataset, a quantum-enhanced architecture, and standard accuracy metrics.
+        </p>
+
+        <h3>2025: a smaller variational classifier</h3>
+        <p>
+          The newest paper argues that QCNNs are expensive in qubits and complexity, and optimizes a
+          variational quantum classifier instead. It searches 18 combinations of feature map, ansatz,
+          and optimizer on 220 images resized to 32×32 pixels, reduced by PCA to four dimensions. The
+          best configuration reaches 93% accuracy with lower quantum resource demands.
+        </p>
+
+        <h2 id="disease">The adjacent crop-disease paper</h2>
+        <p>
+          Aiswarya and Sreekumar apply a quantum image representation (EDQRCI) to plant disease
+          detection. It is not oil-palm-specific, but it belongs in the same conversation: quantum
+          image encoding as a preprocessing layer for crop-health screening. The paper is a proof of
+          concept, not an agronomic validation.
+        </p>
+
+        <div class="callout">
+          <span class="callout__label">Accuracy is not advantage</span>
+          <p>
+            93–95% accuracy sounds strong until you ask what a classical CNN achieves on the same
+            split. None of the abstracts in this set establishes an advantage over a modern classical
+            baseline or reports the cost of the quantum pipeline end to end.
+          </p>
+        </div>
+
+        <h2 id="caveats">Reading the accuracy numbers</h2>
+        <p>
+          There are several reasons to be cautious. The datasets are small and low-resolution; 220
+          images at 32×32 with PCA to four dimensions is a compact benchmark, not an operational
+          system. The images come from one region, which limits claims about generalization. Training
+          and test splits are not described in enough detail in the abstracts to judge leakage or
+          variance.
+        </p>
+        <p>
+          There is also a baseline problem. A QCNN paper should compare against a classical CNN of
+          similar size, and a VQC paper should compare against classical classifiers on the same
+          features. Otherwise the result tells us that a model can learn, not that the quantum
+          component adds value.
+        </p>
+        <p>
+          Finally, the venue matters for expectations. Several papers are conference proceedings in
+          Indonesian, which is perfectly legitimate but means the work has not necessarily been
+          exposed to the same review scrutiny as a journal paper in the field. That is a reason to
+          read carefully, not a reason to dismiss it.
+        </p>
+
+        <h2 id="next">What a credible study needs</h2>
+        <ul>
+          <li>A larger, multi-site dataset with a documented split and variance across runs.</li>
+          <li>Strong classical baselines: at minimum a CNN and a standard classifier on the same features.</li>
+          <li>End-to-end accounting: data loading, circuit execution, readout, and classical post-processing.</li>
+          <li>Hardware versus simulator results reported separately.</li>
+          <li>An agronomic outcome, not just a classification metric: detection of stress, disease, or yield-relevant conditions.</li>
+          <li>Released code and preprocessing so the result can be reproduced.</li>
+        </ul>
+        <p>
+          The Bengkalis work is valuable because it establishes that the pipeline can be built and that
+          the images are amenable to quantum representations. The next step is to make the comparison
+          unavoidable.
+        </p>
+
+        <h2 id="reading">Further reading</h2>
+        <ul>
+          <li><a href="https://doi.org/10.55732/jikdiskomvis.v7i2.677" target="_blank" rel="noopener">Amirullah &amp; Gultom, “Analisis Citra Perkebunan Kelapa Sawit dengan Pendekatan Quantum Image Processing,” J. Comput. Sci. Vis. Commun. Des. 7(2), 102–111 (2022).</a></li>
+          <li><a href="https://garuda.kemdiktisaintek.go.id/documents/detail/4378321" target="_blank" rel="noopener">Gultom &amp; Amirullah, “Komparasi Waktu Pemrosesan CPU antara QHED, Canny dan Sobel dalam Deteksi Tepi Gambar Perkebunan Kelapa Sawit,” ABEC Indonesia 11 (2023).</a></li>
+          <li><a href="https://garuda.kemdiktisaintek.go.id/documents/detail/4724403" target="_blank" rel="noopener">Amirullah &amp; Gultom, “Classification of Oil Palm Trees Using Quantum Convolutional Neural Network (QCNN),” ABEC Indonesia 12, 196–201 (2024).</a></li>
+          <li><a href="https://proceeding.isas.or.id/index.php/sentrinov/article/view/1738" target="_blank" rel="noopener">Amirullah &amp; Gultom, “Optimasi Variational Quantum Classifier (VQC) pada Klasifikasi Gambar Perkebunan Kelapa Sawit,” SENTRINOV, 540–551 (2025).</a></li>
+          <li><a href="https://doi.org/10.1109/i4tech55392.2022.9952878" target="_blank" rel="noopener">Aiswarya &amp; Sreekumar, “Plant Disease Detection Using Quantum Image Processing,” I4Tech (2022).</a></li>
+        </ul>
+
+        <div class="article-foot">
+          <p><strong>Built from:</strong> the papers linked under “Further reading”. Summaries and judgements are mine; source claims remain with the authors.</p>
+          <p>By Rizal · Last revised 4 December 2026</p>
+        </div>
+      </article>
+
+      <aside class="article-aside">
+        <nav class="toc" aria-label="In this note">
+          <span class="toc__label">In this note</span>
+          <ol>
+            <li><a href="#why">Why oil palm</a></li>
+            <li><a href="#line">The Bengkalis line of work</a></li>
+            <li><a href="#disease">The adjacent crop-disease paper</a></li>
+            <li><a href="#caveats">Reading the accuracy numbers</a></li>
+            <li><a href="#next">What a credible study needs</a></li>
+            <li><a href="#reading">Further reading</a></li>
+          </ol>
+        </nav>
+        <div class="aside-card">
+          <strong>About these notes</strong>
+          <p>Synthesis notes built from the public bibliography. Corrections and counterexamples are welcome.</p>
+          <a class="btn btn-ghost btn-sm" href="../notes.html">All field notes →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="../research.html">Research themes</a></li>
+            <li><a href="../notes.html">Field notes</a></li>
+            <li><a href="../publications.html">Publications</a></li>
+            <li><a href="../providers.html">Quantum providers</a></li>
+            <li><a href="../about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="../research.html#error-correction">Error correction</a></li>
+            <li><a href="../research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="../research.html#photonics">Photonics</a></li>
+            <li><a href="../research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

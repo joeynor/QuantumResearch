@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum optimization for power grids: what the first real benchmarks show — Quantum Notes</title>
+  <meta name="description" content="A critical read of recent quantum optimization work on power grids: cycle-edge encoding, AC-OPF benchmarks, and the gap between demos and deployment.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/notes/quantum-power-grids.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Quantum optimization for power grids: what the first real benchmarks show — Quantum Notes">
+  <meta property="og:description" content="A critical read of recent quantum optimization work on power grids: cycle-edge encoding, AC-OPF benchmarks, and the gap between demos and deployment.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/notes/quantum-power-grids.html">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quantum optimization for power grids: what the first real benchmarks show — Quantum Notes">
+  <meta name="twitter:description" content="A critical read of recent quantum optimization work on power grids: cycle-edge encoding, AC-OPF benchmarks, and the gap between demos and deployment.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="../css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="notes">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="progress-bar" data-progress aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="../index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="../research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="../notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="../publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="../providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="../about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="../about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+          <a href="../notes.html">Notes</a><span aria-hidden="true">/</span>
+          <span>Power systems</span>
+        </nav>
+        <div class="note-card__top">
+          <span class="note-tag">Power systems</span>
+        </div>
+        <h1>Quantum optimization for power grids: what the first real benchmarks show</h1>
+        <p class="article-deck">Two 2026 studies test hybrid algorithms on distribution reconfiguration and AC optimal power flow. The interesting result is not a speedup — it is how much the problem encoding matters.</p>
+        <div class="article-meta">
+          <time datetime="2026-12-08">8 December 2026</time>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>Rizal</span>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>11 min read</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-wrap">
+      <article class="article-body" data-article-body>
+        <p>
+          Power systems are one of the most plausible near-term application areas for quantum
+          optimization. The problems are combinatorial, the constraints are physical, and the
+          classical tooling is mature enough that any claimed advantage has to be demonstrated
+          carefully. Two 2026 papers make that tension visible.
+        </p>
+
+        <h2 id="why">Why grids are a target</h2>
+        <p>
+          Unit commitment, AC optimal power flow, and distribution network reconfiguration all mix
+          discrete decisions with continuous physics. Unit commitment decides which generators are
+          on; optimal power flow solves for voltages and dispatch; reconfiguration chooses a network
+          topology that satisfies radiality and electrical limits. These are nonconvex, often
+          NP-hard problems where classical solvers rely on decomposition and heuristics.
+        </p>
+        <p>
+          Quantum optimization promises a different search strategy, usually through quadratic
+          unconstrained binary optimization or Ising formulations. The catch is familiar: encoding
+          constraints costs qubits, and a penalty term that is easy to write can be hard to tune.
+          Feasibility is not a detail added after the algorithm; it is part of the algorithm.
+        </p>
+
+        <h2 id="encoding">Two 2026 approaches</h2>
+        <h3>Distribution reconfiguration with cycle-edge encoding</h3>
+        <p>
+          Alashkar et al. propose a two-stage quantum-classical method for distribution network
+          reconfiguration. Their cycle-edge encoding is the substantive idea: it represents network
+          configurations so that every encoded solution is a spanning tree. An iterative linear-ramp
+          QAOA then searches only the topologically feasible subspace, while a classical second stage
+          enforces the electrical operating constraints.
+        </p>
+        <p>
+          This is a useful template. Rather than paying penalty terms for every constraint, the
+          encoding removes one large class of infeasible solutions before the quantum optimizer sees
+          them. The classical stage handles the part that is awkward for the quantum circuit.
+        </p>
+
+        <h3>Benchmarking AC-OPF with unit commitment</h3>
+        <p>
+          Gaidai and Mukherjee study single-period AC optimal power flow with unit commitment
+          (AC-OPF-UC) and ask whether hybrid variational algorithms improve on classical approaches.
+          They describe the work as the first direct evaluation of quantum or hybrid methods on this
+          problem class.
+        </p>
+        <p>
+          The framing matters. A benchmark is not a speedup claim. It is a test of whether a hybrid
+          pipeline can produce useful solutions under realistic constraints, with a classical
+          baseline and a clear accounting of time and resources.
+        </p>
+
+        <h2 id="context">What the reviews add</h2>
+        <p>
+          Zhang’s 2024 TechRxiv review surveys quantum approaches to optimal power flow and maps the
+          formulations, algorithms, and practical assumptions behind them. The 2025 PNNL review by
+          Chen and Vu widens the lens to power-system optimization more broadly and is explicit about
+          the readiness gap: useful quantum methods have to survive noisy hardware, data-loading
+          costs, and the operational reliability requirements of a grid.
+        </p>
+        <p>
+          Read together, the reviews and the 2026 papers point to the same bottleneck. The question
+          is no longer whether a power-flow problem can be written as a Hamiltonian. It is whether the
+          resulting workflow can beat a mature classical solver on a problem size that matters.
+        </p>
+
+        <div class="callout">
+          <span class="callout__label">What I take away</span>
+          <ul>
+            <li>Encoding is not preprocessing; it is the core algorithmic design choice.</li>
+            <li>Feasibility-first formulations are more convincing than penalty-heavy QUBO mappings.</li>
+            <li>Classical co-processing is part of the architecture, not an admission of failure.</li>
+            <li>No abstract here claims an operational advantage; these are methodology and benchmark papers.</li>
+          </ul>
+        </div>
+
+        <h2 id="read">How to read the results</h2>
+        <table class="data-table">
+          <caption>What each paper contributes, and where the classical work remains.</caption>
+          <thead>
+            <tr><th>Problem</th><th>Paper</th><th>Quantum role</th><th>Classical role</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Distribution reconfiguration</td><td>Alashkar et al. 2026</td><td>LR-QAOA over feasible spanning trees</td><td>Electrical constraints after search</td></tr>
+            <tr><td>AC-OPF + unit commitment</td><td>Gaidai &amp; Mukherjee 2026</td><td>Hybrid variational search</td><td>Direct baseline and benchmark</td></tr>
+            <tr><td>Optimal power flow</td><td>Zhang 2024</td><td>Survey of formulations</td><td>Operational context</td></tr>
+            <tr><td>Power-system optimization</td><td>Chen &amp; Vu 2025</td><td>Technology review</td><td>Readiness assessment</td></tr>
+          </tbody>
+        </table>
+        <p>
+          Three questions separate a useful benchmark from a demo. First, does it compare against a
+          strong classical solver on the same instances? Second, does it report end-to-end time,
+          including encoding, calibration, and readout? Third, does it test more than one problem
+          size, so that scaling can be inferred rather than asserted?
+        </p>
+        <p>
+          A fourth question is specific to grids: what happens when the quantum stage returns an
+          infeasible or low-quality solution? A hybrid system needs a recovery path, not just a
+          sampler.
+        </p>
+
+        <h2 id="open">Open questions</h2>
+        <ul>
+          <li>Can feasibility-preserving encodings scale beyond small radial networks?</li>
+          <li>How do hybrid methods behave under realistic correlated noise and time-varying loads?</li>
+          <li>What is the right classical-quantum split for real-time operations?</li>
+          <li>Will error-corrected hardware change the benchmark, or only the cost of the quantum step?</li>
+          <li>Can the community agree on standard instances and reporting conventions?</li>
+        </ul>
+        <p>
+          My current view is that power systems are a strong testbed precisely because the classical
+          baselines are hard to beat. That makes the area less hype-prone and more informative. If a
+          quantum method wins here, the result will be difficult to dismiss.
+        </p>
+
+        <h2 id="reading">Further reading</h2>
+        <ul>
+          <li><a href="https://arxiv.org/abs/2609.40264" target="_blank" rel="noopener">Alashkar et al., “Two-Stage Quantum-Classical Distribution Network Reconfiguration via Cycle-Edge Encoding,” arXiv:2609.40264 (2026).</a></li>
+          <li><a href="https://arxiv.org/abs/2607.15543" target="_blank" rel="noopener">Gaidai &amp; Mukherjee, “Benchmarking Hybrid Quantum-Classical Algorithms for Power Grid Optimization Problems,” arXiv:2607.15543 (2026).</a></li>
+          <li><a href="https://doi.org/10.36227/techrxiv.172788919.95251396/v1" target="_blank" rel="noopener">Zhang, “A Review of Quantum Computing Applications in Optimal Power Flow Calculations in Power Systems,” TechRxiv (2024).</a></li>
+          <li><a href="https://www.pnnl.gov/publications/review-quantum-computing-technologies-power-system-optimization" target="_blank" rel="noopener">Chen &amp; Vu, “A Review of Quantum Computing Technologies in Power System Optimization,” PNNL-37598 (2025).</a></li>
+        </ul>
+
+        <div class="article-foot">
+          <p><strong>Built from:</strong> the papers linked under “Further reading”. Summaries and judgements are mine; source claims remain with the authors.</p>
+          <p>By Rizal · Last revised 8 December 2026</p>
+        </div>
+      </article>
+
+      <aside class="article-aside">
+        <nav class="toc" aria-label="In this note">
+          <span class="toc__label">In this note</span>
+          <ol>
+            <li><a href="#why">Why grids are a target</a></li>
+            <li><a href="#encoding">Two 2026 approaches</a></li>
+            <li><a href="#context">What the reviews add</a></li>
+            <li><a href="#read">How to read the results</a></li>
+            <li><a href="#open">Open questions</a></li>
+            <li><a href="#reading">Further reading</a></li>
+          </ol>
+        </nav>
+        <div class="aside-card">
+          <strong>About these notes</strong>
+          <p>Synthesis notes built from the public bibliography. Corrections and counterexamples are welcome.</p>
+          <a class="btn btn-ghost btn-sm" href="../notes.html">All field notes →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="../research.html">Research themes</a></li>
+            <li><a href="../notes.html">Field notes</a></li>
+            <li><a href="../publications.html">Publications</a></li>
+            <li><a href="../providers.html">Quantum providers</a></li>
+            <li><a href="../about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="../research.html#error-correction">Error correction</a></li>
+            <li><a href="../research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="../research.html#photonics">Photonics</a></li>
+            <li><a href="../research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

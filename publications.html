@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications — Quantum Notes</title>
+  <meta name="description" content="Papers, reports, and reviews on quantum computing for power systems, finance, agriculture/agri-food, and self-stabilizing algorithms — with source links and BibTeX.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/publications.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Publications — Quantum Notes">
+  <meta property="og:description" content="Papers, reports, and reviews on quantum computing for power systems, finance, agriculture/agri-food, and self-stabilizing algorithms — with source links and BibTeX.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/publications.html">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Publications — Quantum Notes">
+  <meta name="twitter:description" content="Papers, reports, and reviews on quantum computing for power systems, finance, agriculture/agri-food, and self-stabilizing algorithms — with source links and BibTeX.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="publications">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Publications</span>
+        </nav>
+        <h1>Publications</h1>
+        <p>
+          A working bibliography across four areas: quantum computing for power systems,
+          finance, agriculture and agri-food supply chains, and self-stabilizing algorithms.
+          Every entry links to arXiv, a DOI, or the publisher.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="callout pub-intro" data-reveal>
+          <span class="callout__label">How this list is built</span>
+          <p>
+            Compiled from primary sources and public reading lists, including
+            <a href="https://github.com/siyuan-bruce/Quantum-Finance" target="_blank" rel="noopener">Siyuan Bruce’s
+            Quantum-Finance collection</a>. The agriculture section includes direct oil-palm quantum
+            image-processing studies from Politeknik Negeri Bengkalis alongside broader reviews and
+            supply-chain work. The self-stabilization section is deliberately small: it is an early,
+            interdisciplinary area.
+          </p>
+        </div>
+
+        <div class="toolbar toolbar--pubs">
+          <div class="pub-filters">
+            <div class="filter-row">
+              <span class="filter-label">Topic</span>
+              <div class="filter-group" role="group" aria-label="Filter publications by topic">
+                <button class="chip" data-pub-topic="all" aria-pressed="true">All topics</button>
+                <button class="chip" data-pub-topic="power" aria-pressed="false">Power systems</button>
+                <button class="chip" data-pub-topic="finance" aria-pressed="false">Quantum finance</button>
+                <button class="chip" data-pub-topic="agri" aria-pressed="false">Agriculture</button>
+                <button class="chip" data-pub-topic="selfstab" aria-pressed="false">Self-stabilization</button>
+              </div>
+            </div>
+            <div class="filter-row">
+              <span class="filter-label">Year</span>
+              <div class="filter-group" role="group" aria-label="Filter publications by year">
+                <button class="chip" data-pub-filter="all" aria-pressed="true">All years</button>
+                <button class="chip" data-pub-filter="2026" aria-pressed="false">2026</button>
+                <button class="chip" data-pub-filter="2025" aria-pressed="false">2025</button>
+                <button class="chip" data-pub-filter="2024" aria-pressed="false">2024</button>
+                <button class="chip" data-pub-filter="2023" aria-pressed="false">2023</button>
+                <button class="chip" data-pub-filter="2022" aria-pressed="false">2022</button>
+                <button class="chip" data-pub-filter="earlier" aria-pressed="false">Earlier</button>
+              </div>
+            </div>
+          </div>
+          <p class="results-note results-note--inline" data-pub-results aria-live="polite">31 entries</p>
+        </div>
+
+        <div class="pub-list" data-pub-list>
+          <article class="pub" data-pub data-year="2026" data-topic="power">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Power systems</span>
+                </div>
+                <h2>Two-Stage Quantum-Classical Distribution Network Reconfiguration via Cycle-Edge Encoding</h2>
+                <p class="pub__authors">Nowar Alashkar, Cade Kennedy, Phillip C. Lotshaw, Shaked Regev, Miguel Angel Lopez-Ruiz, Ananth Kaushik, Paul Smith, Claudio Girotto, Martin Roetteler</p>
+                <p class="pub__venue">arXiv:2609.40264 [quant-ph] · 2026</p>
+              </div>
+              <span class="pub__year">2026</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Proposes a two-stage quantum-classical method for distribution network reconfiguration. A cycle-edge encoding restricts LR-QAOA to feasible spanning trees, while a classical stage enforces the electrical operating constraints.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/2609.40264" target="_blank" rel="noopener" aria-label="Read preprint: Two-Stage Quantum-Classical Distribution Network Reconfiguration via Cycle-Edge Encoding">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Two-Stage Quantum-Classical Distribution Network Reconfiguration via Cycle-Edge Encoding">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{alashkar2026twostagequantumclassicaldistributionnetwork,
+  title         = {Two-Stage Quantum-Classical Distribution Network Reconfiguration via Cycle-Edge Encoding},
+  author        = {Alashkar, Nowar and Kennedy, Cade and Lotshaw, Phillip C. and Regev, Shaked and Lopez-Ruiz, Miguel Angel and Kaushik, Ananth and Smith, Paul and Girotto, Claudio and Roetteler, Martin},
+  year          = {2026},
+  eprint        = {2609.40264},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/2609.40264}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2026" data-topic="power">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Power systems</span>
+                </div>
+                <h2>Benchmarking Hybrid Quantum-Classical Algorithms for Power Grid Optimization Problems</h2>
+                <p class="pub__authors">Igor Gaidai, Rick Mukherjee</p>
+                <p class="pub__venue">arXiv:2607.15543 [quant-ph] · 2026</p>
+              </div>
+              <span class="pub__year">2026</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Benchmarks hybrid variational algorithms against classical approaches on single-period AC optimal power flow with unit commitment. The authors frame it as a first direct head-to-head evaluation for this problem class.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/2607.15543" target="_blank" rel="noopener" aria-label="Read preprint: Benchmarking Hybrid Quantum-Classical Algorithms for Power Grid Optimization Problems">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Benchmarking Hybrid Quantum-Classical Algorithms for Power Grid Optimization Problems">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{gaidai2026benchmarkinghybridquantumclassicalalgorithms,
+  title         = {Benchmarking Hybrid Quantum-Classical Algorithms for Power Grid Optimization Problems},
+  author        = {Gaidai, Igor and Mukherjee, Rick},
+  year          = {2026},
+  eprint        = {2607.15543},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/2607.15543}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2026" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Agriculture &amp; agri-food</span>
+                </div>
+                <h2>The quantum-enhanced agri-ledger: a simulation-based pathway to incentivized climate-smart agronomy</h2>
+                <p class="pub__authors">A. Harsha Kumar, N. Saran, K. Kumaran, G. Saranya, Disha Daniel, Preetham Venkatram C, Himeswar Potnuru</p>
+                <p class="pub__venue">Frontiers in Agronomy 8, 1768500 (2026)</p>
+              </div>
+              <span class="pub__year">2026</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>A simulation-based framework combining quantum-dot VOC sensing, federated learning, and a proof-of-sustainable-practice consensus to link crop-stress detection with verifiable sustainability incentives.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.3389/fagro.2026.1768500" target="_blank" rel="noopener" aria-label="Read paper: The quantum-enhanced agri-ledger: a simulation-based pathway to incentivized climate-smart agronomy">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for The quantum-enhanced agri-ledger: a simulation-based pathway to incentivized climate-smart agronomy">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{harshakumar2026agriledger,
+  title   = {The quantum-enhanced agri-ledger: a simulation-based pathway to incentivized climate-smart agronomy},
+  author  = {Harsha Kumar, A. and Saran, N. and Kumaran, K. and Saranya, G. and Daniel, Disha and Venkatram C, Preetham and Potnuru, Himeswar},
+  journal = {Frontiers in Agronomy},
+  volume  = {8},
+  pages   = {1768500},
+  year    = {2026},
+  doi     = {10.3389/fagro.2026.1768500}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2025" data-topic="power">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Report</span>
+                  <span class="tag">Power systems</span>
+                </div>
+                <h2>A Review of Quantum Computing Technologies in Power System Optimization</h2>
+                <p class="pub__authors">Y. Chen, T. Vu</p>
+                <p class="pub__venue">Pacific Northwest National Laboratory · PNNL-37598 · Richland, WA · 2025</p>
+              </div>
+              <span class="pub__year">2025</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>A PNNL review of quantum computing technologies for power-system optimization, covering candidate algorithms, application areas, and the gap between current hardware and practical deployment.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://www.pnnl.gov/publications/review-quantum-computing-technologies-power-system-optimization" target="_blank" rel="noopener" aria-label="Read report: A Review of Quantum Computing Technologies in Power System Optimization">Read report ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for A Review of Quantum Computing Technologies in Power System Optimization">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@techreport{chen2025review,
+  title       = {A Review of Quantum Computing Technologies in Power System Optimization},
+  author      = {Chen, Y. and Vu, T.},
+  year        = {2025},
+  institution = {Pacific Northwest National Laboratory},
+  number      = {PNNL-37598},
+  address     = {Richland, WA},
+  url         = {https://www.pnnl.gov/publications/review-quantum-computing-technologies-power-system-optimization}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2025" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Book chapter</span>
+                  <span class="tag">Agriculture &amp; agri-food</span>
+                </div>
+                <h2>Quantum-Enhanced Agricultural Supply Chain Optimization With Real-World Case Studies and International Regulatory Compliance</h2>
+                <p class="pub__authors">Shashank Solanki, Vijaishree Dubey Pandey, Vijeta Verma</p>
+                <p class="pub__venue">In Revolutionizing Sustainable Food Production With Quantum Computing, pp. 215–248 (IGI Global, 2025)</p>
+              </div>
+              <span class="pub__year">2025</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Formulates cold-chain agri-food logistics as a binary quadratic model and tests hybrid QAOA on wheat and salmon supply-chain scenarios, adding blockchain traceability and WTO/Codex compliance considerations.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.4018/979-8-3373-3957-3.ch007" target="_blank" rel="noopener" aria-label="Read chapter: Quantum-Enhanced Agricultural Supply Chain Optimization With Real-World Case Studies and International Regulatory Compliance">Read chapter ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Quantum-Enhanced Agricultural Supply Chain Optimization With Real-World Case Studies and International Regulatory Compliance">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@incollection{solanki2025supply,
+  title     = {Quantum-Enhanced Agricultural Supply Chain Optimization With Real-World Case Studies and International Regulatory Compliance},
+  author    = {Solanki, Shashank and Pandey, Vijaishree Dubey and Verma, Vijeta},
+  booktitle = {Revolutionizing Sustainable Food Production With Quantum Computing},
+  pages     = {215--248},
+  publisher = {IGI Global},
+  year      = {2025},
+  doi       = {10.4018/979-8-3373-3957-3.ch007}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2025" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Agriculture &amp; agri-food</span>
+                </div>
+                <h2>Optimizing resource allocation in precision farming using quantum enhanced algorithms and quantum sensor networks</h2>
+                <p class="pub__authors">Hatoon S. AlSagri, Ankit Kumar, Abdul Khader Jilani Saudagar, Abhishek Kumar, Linesh Raja</p>
+                <p class="pub__venue">Journal of Cloud Computing 14, 47 (2025)</p>
+              </div>
+              <span class="pub__year">2025</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Proposes QYieldOpt, a simulated hybrid quantum-classical framework combining QAOA, quantum gradient allocation, and quantum sensor feedback for irrigation and fertilizer decisions in precision farming.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.1186/s13677-025-00769-2" target="_blank" rel="noopener" aria-label="Read paper: Optimizing resource allocation in precision farming using quantum enhanced algorithms and quantum sensor networks">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Optimizing resource allocation in precision farming using quantum enhanced algorithms and quantum sensor networks">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{alsagri2025qyieldopt,
+  title   = {Optimizing resource allocation in precision farming using quantum enhanced algorithms and quantum sensor networks},
+  author  = {AlSagri, Hatoon S. and Kumar, Ankit and Saudagar, Abdul Khader Jilani and Kumar, Abhishek and Raja, Linesh},
+  journal = {Journal of Cloud Computing},
+  volume  = {14},
+  number  = {1},
+  pages   = {47},
+  year    = {2025},
+  doi     = {10.1186/s13677-025-00769-2}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2025" data-topic="selfstab">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Self-stabilization</span>
+                </div>
+                <h2>Self-stabilising Quantum Error Correction: A Novel Self-Balancing Approach</h2>
+                <p class="pub__authors">Mark T. Short</p>
+                <p class="pub__venue">Zenodo preprint · 10 February 2025</p>
+              </div>
+              <span class="pub__year">2025</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>A self-published preprint proposing an iterative self-stabilising QEC scheme intended to avoid extra qubits. The reported perfect-correction results up to 32 qubits have not been peer reviewed and should be treated cautiously.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.5281/zenodo.14841853" target="_blank" rel="noopener" aria-label="View preprint: Self-stabilising Quantum Error Correction: A Novel Self-Balancing Approach">View preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Self-stabilising Quantum Error Correction: A Novel Self-Balancing Approach">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{short2025selfstabilising,
+  title        = {Self-stabilising Quantum Error Correction: A Novel Self-Balancing Approach},
+  author       = {Short, Mark T.},
+  year         = {2025},
+  howpublished = {Zenodo preprint},
+  doi          = {10.5281/zenodo.14841853},
+  url          = {https://doi.org/10.5281/zenodo.14841853}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2025" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Conference</span>
+                  <span class="tag">Oil palm · QImP</span>
+                </div>
+                <h2>Optimasi Variational Quantum Classifier (VQC) pada Klasifikasi Gambar Perkebunan Kelapa Sawit</h2>
+                <p class="pub__authors">Desi Amirullah, Lipantri Mashur Gultom</p>
+                <p class="pub__venue">Prosiding SENTRINOV, pp. 540–551 (2025) · in Indonesian</p>
+              </div>
+              <span class="pub__year">2025</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Optimizes a variational quantum classifier over feature maps, ansätze, and optimizers to separate oil-palm from non-oil-palm imagery, reaching 93% accuracy with lower qubit overhead than a QCNN.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://proceeding.isas.or.id/index.php/sentrinov/article/view/1738" target="_blank" rel="noopener" aria-label="View proceedings: Optimasi Variational Quantum Classifier (VQC) pada Klasifikasi Gambar Perkebunan Kelapa Sawit">View proceedings ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Optimasi Variational Quantum Classifier (VQC) pada Klasifikasi Gambar Perkebunan Kelapa Sawit">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@inproceedings{amirullah2025vqc,
+  title     = {Optimasi Variational Quantum Classifier (VQC) pada Klasifikasi Gambar Perkebunan Kelapa Sawit},
+  author    = {Amirullah, Desi and Gultom, Lipantri Mashur},
+  booktitle = {Prosiding Seminar Nasional Terapan Riset Inovatif (SENTRINOV)},
+  pages     = {540--551},
+  year      = {2025},
+  url       = {https://proceeding.isas.or.id/index.php/sentrinov/article/view/1738}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2024" data-topic="power">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Power systems</span>
+                </div>
+                <h2>A Review of Quantum Computing Applications in Optimal Power Flow Calculations in Power Systems</h2>
+                <p class="pub__authors">Runhao Zhang</p>
+                <p class="pub__venue">TechRxiv · 2 October 2024</p>
+              </div>
+              <span class="pub__year">2024</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Surveys quantum computing approaches to optimal power flow, covering problem formulations, candidate algorithms, and where quantum methods might fit into power-system planning and operation.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.36227/techrxiv.172788919.95251396/v1" target="_blank" rel="noopener" aria-label="Read preprint: A Review of Quantum Computing Applications in Optimal Power Flow Calculations in Power Systems">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for A Review of Quantum Computing Applications in Optimal Power Flow Calculations in Power Systems">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{zhang2024quantumreview,
+  title        = {A Review of Quantum Computing Applications in Optimal Power Flow Calculations in Power Systems},
+  author       = {Zhang, Runhao},
+  year         = {2024},
+  howpublished = {TechRxiv},
+  month        = oct,
+  doi          = {10.36227/techrxiv.172788919.95251396/v1},
+  url          = {https://doi.org/10.36227/techrxiv.172788919.95251396/v1}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2024" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Agriculture &amp; agri-food</span>
+                </div>
+                <h2>Harnessing quantum computing for smart agriculture: Empowering sustainable crop management and yield optimization</h2>
+                <p class="pub__authors">Chrysanthos Maraveas, Debanjan Konar, Dimosthenis K. Michopoulos, Konstantinos G. Arvanitis, Kostas P. Peppas</p>
+                <p class="pub__venue">Computers and Electronics in Agriculture 218, 108680 (2024)</p>
+              </div>
+              <span class="pub__year">2024</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Reviews quantum computing for smart agriculture, covering crop management, yield optimization, sensing, and the practical path from quantum algorithms to farm-scale deployment.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.1016/j.compag.2024.108680" target="_blank" rel="noopener" aria-label="Read paper: Harnessing quantum computing for smart agriculture: Empowering sustainable crop management and yield optimization">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Harnessing quantum computing for smart agriculture: Empowering sustainable crop management and yield optimization">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{maraveas2024smart,
+  title   = {Harnessing quantum computing for smart agriculture: Empowering sustainable crop management and yield optimization},
+  author  = {Maraveas, Chrysanthos and Konar, Debanjan and Michopoulos, Dimosthenis K. and Arvanitis, Konstantinos G. and Peppas, Kostas P.},
+  journal = {Computers and Electronics in Agriculture},
+  volume  = {218},
+  pages   = {108680},
+  year    = {2024},
+  doi     = {10.1016/j.compag.2024.108680}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2024" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Agriculture &amp; agri-food</span>
+                </div>
+                <h2>Quantum computing: current and potential applications in digital agriculture</h2>
+                <p class="pub__authors">Kleber Xavier Sampaio de Souza, Édson Luis Bolfe, Maria Angelica de Andrade Leite, Martha Delphino Bambini, Marcos Cezar Visoli, Ariovaldo Luchiari Júnior, Felipe Rodrigues da Silva, Júlio César Dalla Mora Esquerdo, Juliana Erika de Carvalho Teixeira Yassitepe</p>
+                <p class="pub__venue">Pesquisa Agropecuária Brasileira 59, e03753 (2024)</p>
+              </div>
+              <span class="pub__year">2024</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Reviews potential quantum applications in digital agriculture across bioinformatics, remote sensing, climate modelling, and smart farming, with a strategic view of adoption and current service offerings.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.1590/s1678-3921.pab2024.v59.03753" target="_blank" rel="noopener" aria-label="Read paper: Quantum computing: current and potential applications in digital agriculture">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Quantum computing: current and potential applications in digital agriculture">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{souza2024digital,
+  title   = {Quantum computing: current and potential applications in digital agriculture},
+  author  = {de Souza, Kleber Xavier Sampaio and Bolfe, {\&#x27;E}dson Luis and de Andrade Leite, Maria Angelica and Bambini, Martha Delphino and Visoli, Marcos Cezar and Luchiari J{\&#x27;u}nior, Ariovaldo and da Silva, Felipe Rodrigues and Esquerdo, J{\&#x27;u}lio C{\&#x27;e}sar Dalla Mora and Yassitepe, Juliana Erika de Carvalho Teixeira},
+  journal = {Pesquisa Agropecu{\&#x27;a}ria Brasileira},
+  volume  = {59},
+  pages   = {e03753},
+  year    = {2024},
+  doi     = {10.1590/s1678-3921.pab2024.v59.03753}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2024" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Conference</span>
+                  <span class="tag">Oil palm · QImP</span>
+                </div>
+                <h2>Classification of Oil Palm Trees Using Quantum Convolutional Neural Network (QCNN)</h2>
+                <p class="pub__authors">Desi Amirullah, Lipantri Mashur Gultom</p>
+                <p class="pub__venue">ABEC Indonesia 12, 196–201 (2024)</p>
+              </div>
+              <span class="pub__year">2024</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Applies a quantum convolutional neural network to drone imagery from Bengkalis Island for oil-palm tree classification, reporting 94.7% training and 92.5% test accuracy.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://garuda.kemdiktisaintek.go.id/documents/detail/4724403" target="_blank" rel="noopener" aria-label="View record: Classification of Oil Palm Trees Using Quantum Convolutional Neural Network (QCNN)">View record ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Classification of Oil Palm Trees Using Quantum Convolutional Neural Network (QCNN)">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@inproceedings{amirullah2024qcnn,
+  title     = {Classification of Oil Palm Trees Using Quantum Convolutional Neural Network (QCNN)},
+  author    = {Amirullah, Desi and Gultom, Lipantri Mashur},
+  booktitle = {ABEC Indonesia},
+  volume    = {12},
+  pages     = {196--201},
+  year      = {2024},
+  url       = {https://garuda.kemdiktisaintek.go.id/documents/detail/4724403}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2023" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Improving the Efficiency of Payments Systems Using Quantum Computing</h2>
+                <p class="pub__authors">Christopher McMahon, Donald McGillivray, Ajit Desai, Francisco Rivadeneyra, Jean-Paul Lam, Thomas Lo, Danica Marsden, Vladimir Skavysh</p>
+                <p class="pub__venue">arXiv:2209.15392 [quant-ph] · 2023</p>
+              </div>
+              <span class="pub__year">2023</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Formulates high-value payment ordering as a combinatorial optimization problem and tests hybrid quantum annealing to improve liquidity efficiency in payment systems.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/2209.15392" target="_blank" rel="noopener" aria-label="Read preprint: Improving the Efficiency of Payments Systems Using Quantum Computing">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Improving the Efficiency of Payments Systems Using Quantum Computing">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{mcmahon2023improvingefficiencypaymentssystems,
+  title         = {Improving the Efficiency of Payments Systems Using Quantum Computing},
+  author        = {McMahon, Christopher and McGillivray, Donald and Desai, Ajit and Rivadeneyra, Francisco and Lam, Jean-Paul and Lo, Thomas and Marsden, Danica and Skavysh, Vladimir},
+  year          = {2023},
+  eprint        = {2209.15392},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/2209.15392}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2023" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Conference</span>
+                  <span class="tag">Oil palm · QImP</span>
+                </div>
+                <h2>Komparasi Waktu Pemrosesan CPU antara Quantum Hadamard Edge Detection (QHED), Canny dan Sobel dalam Deteksi Tepi Gambar Perkebunan Kelapa Sawit</h2>
+                <p class="pub__authors">Lipantri Mashur Gultom, Desi Amirullah</p>
+                <p class="pub__venue">ABEC Indonesia 11 (2023) · in Indonesian</p>
+              </div>
+              <span class="pub__year">2023</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Compares Quantum Hadamard Edge Detection with Canny and Sobel on oil-palm plantation images across pixel resolutions, reporting processing-time and edge-quality trade-offs.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://garuda.kemdiktisaintek.go.id/documents/detail/4378321" target="_blank" rel="noopener" aria-label="View record: Komparasi Waktu Pemrosesan CPU antara Quantum Hadamard Edge Detection (QHED), Canny dan Sobel dalam Deteksi Tepi Gambar Perkebunan Kelapa Sawit">View record ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Komparasi Waktu Pemrosesan CPU antara Quantum Hadamard Edge Detection (QHED), Canny dan Sobel dalam Deteksi Tepi Gambar Perkebunan Kelapa Sawit">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@inproceedings{gultom2023qhed,
+  title     = {Komparasi Waktu Pemrosesan CPU antara Quantum Hadamard Edge Detection (QHED), Canny dan Sobel dalam Deteksi Tepi Gambar Perkebunan Kelapa Sawit},
+  author    = {Gultom, Lipantri Mashur and Amirullah, Desi},
+  booktitle = {ABEC Indonesia},
+  volume    = {11},
+  year      = {2023},
+  url       = {https://garuda.kemdiktisaintek.go.id/documents/detail/4378321}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2023" data-topic="selfstab">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Self-stabilization</span>
+                </div>
+                <h2>Quantum Subspace Correction for Constraints</h2>
+                <p class="pub__authors">Kelly Ann Pawlak, Jeffrey M. Epstein, Daniel Crow, Srilekha Gandhari, Ming Li, Thomas C. Bohdanowicz, Jonathan King</p>
+                <p class="pub__venue">arXiv:2310.20191 [quant-ph] · 2023</p>
+              </div>
+              <span class="pub__year">2023</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Constructs stabilizer measurements for constraint-satisfying subspaces and uses them to detect violations and recover the state, a quantum analogue of partial rejection sampling.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/2310.20191" target="_blank" rel="noopener" aria-label="Read preprint: Quantum Subspace Correction for Constraints">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Quantum Subspace Correction for Constraints">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{pawlak2023subspace,
+  title         = {Quantum Subspace Correction for Constraints},
+  author        = {Pawlak, Kelly Ann and Epstein, Jeffrey M. and Crow, Daniel and Gandhari, Srilekha and Li, Ming and Bohdanowicz, Thomas C. and King, Jonathan},
+  year          = {2023},
+  eprint        = {2310.20191},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/2310.20191}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2022" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Mixed Quantum-Classical Method For Fraud Detection with Quantum Feature Selection</h2>
+                <p class="pub__authors">Michele Grossi, Noelle Ibrahim, Voica Radescu, Robert Loredo, Kirsten Voigt, Constantin Von Altrock, Andreas Rudnik</p>
+                <p class="pub__venue">IEEE Transactions on Quantum Engineering (2022) · arXiv:2208.07963</p>
+              </div>
+              <span class="pub__year">2022</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Runs an end-to-end quantum SVM pipeline for payment fraud detection with quantum feature selection on real card data, comparing it against classical baselines.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/2208.07963" target="_blank" rel="noopener" aria-label="Read preprint: Mixed Quantum-Classical Method For Fraud Detection with Quantum Feature Selection">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Mixed Quantum-Classical Method For Fraud Detection with Quantum Feature Selection">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{grossi2022fraud,
+  title         = {Mixed Quantum-Classical Method For Fraud Detection with Quantum Feature Selection},
+  author        = {Grossi, Michele and Ibrahim, Noelle and Radescu, Voica and Loredo, Robert and Voigt, Kirsten and Von Altrock, Constantin and Rudnik, Andreas},
+  year          = {2022},
+  eprint        = {2208.07963},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  note          = {Published in IEEE Transactions on Quantum Engineering},
+  url           = {https://arxiv.org/abs/2208.07963}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2022" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Towards Quantum Advantage in Financial Market Risk using Quantum Gradient Algorithms</h2>
+                <p class="pub__authors">Nikitas Stamatopoulos, Guglielmo Mazzola, Stefan Woerner, William J. Zeng</p>
+                <p class="pub__venue">Quantum 6, 770 (2022)</p>
+              </div>
+              <span class="pub__year">2022</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Develops quantum gradient algorithms for financial market risk, targeting a quantum advantage in risk measures beyond standard Monte Carlo sampling.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.22331/q-2022-07-20-770" target="_blank" rel="noopener" aria-label="Read paper: Towards Quantum Advantage in Financial Market Risk using Quantum Gradient Algorithms">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Towards Quantum Advantage in Financial Market Risk using Quantum Gradient Algorithms">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{stamatopoulos2022risk,
+  title   = {Towards Quantum Advantage in Financial Market Risk using Quantum Gradient Algorithms},
+  author  = {Stamatopoulos, Nikitas and Mazzola, Guglielmo and Woerner, Stefan and Zeng, William J.},
+  journal = {Quantum},
+  volume  = {6},
+  pages   = {770},
+  year    = {2022},
+  doi     = {10.22331/q-2022-07-20-770}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2022" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Oil palm · QImP</span>
+                </div>
+                <h2>Analisis Citra Perkebunan Kelapa Sawit dengan Pendekatan Quantum Image Processing</h2>
+                <p class="pub__authors">Desi Amirullah, Lipantri Mashur Gultom</p>
+                <p class="pub__venue">Journal of Computer Science and Visual Communication Design 7(2), 102–111 (2022) · in Indonesian</p>
+              </div>
+              <span class="pub__year">2022</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Applies quantum image processing to drone imagery of oil-palm plantations, focusing on edge detection. One of the earliest direct QImP studies for oil palm.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.55732/jikdiskomvis.v7i2.677" target="_blank" rel="noopener" aria-label="Read paper: Analisis Citra Perkebunan Kelapa Sawit dengan Pendekatan Quantum Image Processing">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Analisis Citra Perkebunan Kelapa Sawit dengan Pendekatan Quantum Image Processing">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{amirullah2022analisis,
+  title   = {Analisis Citra Perkebunan Kelapa Sawit dengan Pendekatan Quantum Image Processing},
+  author  = {Amirullah, Desi and Gultom, Lipantri Mashur},
+  journal = {Journal of Computer Science and Visual Communication Design},
+  volume  = {7},
+  number  = {2},
+  pages   = {102--111},
+  year    = {2022},
+  doi     = {10.55732/jikdiskomvis.v7i2.677}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2022" data-topic="selfstab">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Self-stabilization</span>
+                </div>
+                <h2>Quantum Entanglement with Self-stabilizing Token Ring for Fault-tolerant Distributed Quantum Computing System</h2>
+                <p class="pub__authors">Jehn-Ruey Jiang</p>
+                <p class="pub__venue">arXiv:2209.11361 [quant-ph] · 2022</p>
+              </div>
+              <span class="pub__year">2022</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Constructs n-qubit entangled states from a self-stabilizing token-ring algorithm and implements the circuits on IBM hardware, targeting fault-tolerant distributed quantum computing and quantum networks.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/2209.11361" target="_blank" rel="noopener" aria-label="Read preprint: Quantum Entanglement with Self-stabilizing Token Ring for Fault-tolerant Distributed Quantum Computing System">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Quantum Entanglement with Self-stabilizing Token Ring for Fault-tolerant Distributed Quantum Computing System">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{jiang2022selfstabilizing,
+  title         = {Quantum Entanglement with Self-stabilizing Token Ring for Fault-tolerant Distributed Quantum Computing System},
+  author        = {Jiang, Jehn-Ruey},
+  year          = {2022},
+  eprint        = {2209.11361},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/2209.11361}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2022" data-topic="agri">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Conference</span>
+                  <span class="tag">Agriculture &amp; agri-food</span>
+                </div>
+                <h2>Plant Disease Detection Using Quantum Image Processing</h2>
+                <p class="pub__authors">Aiswarya K., Sreekumar N. R.</p>
+                <p class="pub__venue">2022 International Conference on Industry 4.0 Technology (I4Tech), pp. 1–6</p>
+              </div>
+              <span class="pub__year">2022</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Uses a quantum image representation (EDQRCI) for plant disease detection, illustrating how quantum image processing could support crop-health screening.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.1109/i4tech55392.2022.9952878" target="_blank" rel="noopener" aria-label="Read paper: Plant Disease Detection Using Quantum Image Processing">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Plant Disease Detection Using Quantum Image Processing">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@inproceedings{aiswarya2022plant,
+  title     = {Plant Disease Detection Using Quantum Image Processing},
+  author    = {Aiswarya, K. and Sreekumar, N. R.},
+  booktitle = {2022 International Conference on Industry 4.0 Technology (I4Tech)},
+  pages     = {1--6},
+  year      = {2022},
+  doi       = {10.1109/i4tech55392.2022.9952878}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2021" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Quantum Algorithms for Mixed Binary Optimization Applied to Transaction Settlement</h2>
+                <p class="pub__authors">Lee Braine, Daniel J. Egger, Jennifer Glick, Stefan Woerner</p>
+                <p class="pub__venue">IEEE Transactions on Quantum Engineering (2021) · arXiv:1910.05788</p>
+              </div>
+              <span class="pub__year">2021</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Extends variational quantum optimization to mixed binary problems with slack variables and applies the approach to securities transaction settlement.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/1910.05788" target="_blank" rel="noopener" aria-label="Read preprint: Quantum Algorithms for Mixed Binary Optimization Applied to Transaction Settlement">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Quantum Algorithms for Mixed Binary Optimization Applied to Transaction Settlement">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{braine2021settlement,
+  title         = {Quantum Algorithms for Mixed Binary Optimization Applied to Transaction Settlement},
+  author        = {Braine, Lee and Egger, Daniel J. and Glick, Jennifer and Woerner, Stefan},
+  year          = {2021},
+  eprint        = {1910.05788},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  note          = {Published in IEEE Transactions on Quantum Engineering},
+  url           = {https://arxiv.org/abs/1910.05788}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2021" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Credit Risk Analysis Using Quantum Computers</h2>
+                <p class="pub__authors">Daniel J. Egger, Ricardo García Gutiérrez, Jordi Cahué Mestre, Stefan Woerner</p>
+                <p class="pub__venue">IEEE Transactions on Quantum Engineering (2021) · arXiv:1907.03044</p>
+              </div>
+              <span class="pub__year">2021</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Estimates credit risk and economic capital with quantum amplitude estimation, including a small-scale implementation on quantum hardware.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/1907.03044" target="_blank" rel="noopener" aria-label="Read preprint: Credit Risk Analysis Using Quantum Computers">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Credit Risk Analysis Using Quantum Computers">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{egger2021credit,
+  title         = {Credit Risk Analysis Using Quantum Computers},
+  author        = {Egger, Daniel J. and Garc{\&#x27;i}a Guti{\&#x27;e}rrez, Ricardo and Cahu{\&#x27;e} Mestre, Jordi and Woerner, Stefan},
+  year          = {2021},
+  eprint        = {1907.03044},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  note          = {Published in IEEE Transactions on Quantum Engineering},
+  url           = {https://arxiv.org/abs/1907.03044}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2020" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Option Pricing using Quantum Computers</h2>
+                <p class="pub__authors">Nikitas Stamatopoulos, Daniel J. Egger, Yue Sun, Christa Zoufal, Raban Iten, Ning Shen, Stefan Woerner</p>
+                <p class="pub__venue">Quantum 4, 291 (2020)</p>
+              </div>
+              <span class="pub__year">2020</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Implements option-pricing circuits and amplitude estimation on quantum hardware, a landmark end-to-end demonstration of quantum computational finance.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.22331/q-2020-07-06-291" target="_blank" rel="noopener" aria-label="Read paper: Option Pricing using Quantum Computers">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Option Pricing using Quantum Computers">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{stamatopoulos2020option,
+  title   = {Option Pricing using Quantum Computers},
+  author  = {Stamatopoulos, Nikitas and Egger, Daniel J. and Sun, Yue and Zoufal, Christa and Iten, Raban and Shen, Ning and Woerner, Stefan},
+  journal = {Quantum},
+  volume  = {4},
+  pages   = {291},
+  year    = {2020},
+  doi     = {10.22331/q-2020-07-06-291}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2020" data-topic="selfstab">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Self-stabilization</span>
+                </div>
+                <h2>A Self-Stabilizing Phase Decoder for Quantum Key Distribution</h2>
+                <p class="pub__authors">Huaxing Xu, Shaohua Wang, Yang Huang, Yaqi Song, Changlei Wang</p>
+                <p class="pub__venue">Applied Sciences 10(5), 1661 (2020)</p>
+              </div>
+              <span class="pub__year">2020</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Presents a self-stabilizing phase decoder for quantum key distribution, designed to hold the decoder at its operating point despite environmental drift.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.3390/app10051661" target="_blank" rel="noopener" aria-label="Read paper: A Self-Stabilizing Phase Decoder for Quantum Key Distribution">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for A Self-Stabilizing Phase Decoder for Quantum Key Distribution">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{xu2020decoder,
+  title   = {A Self-Stabilizing Phase Decoder for Quantum Key Distribution},
+  author  = {Xu, Huaxing and Wang, Shaohua and Huang, Yang and Song, Yaqi and Wang, Changlei},
+  journal = {Applied Sciences},
+  volume  = {10},
+  number  = {5},
+  pages   = {1661},
+  year    = {2020},
+  doi     = {10.3390/app10051661}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2019" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Quantum Risk Analysis</h2>
+                <p class="pub__authors">Stefan Woerner, Daniel J. Egger</p>
+                <p class="pub__venue">npj Quantum Information 5, 15 (2019)</p>
+              </div>
+              <span class="pub__year">2019</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Uses quantum amplitude estimation to compute Value at Risk and Conditional Value at Risk, with circuit-depth trade-offs for near-term hardware.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.1038/s41534-019-0130-6" target="_blank" rel="noopener" aria-label="Read paper: Quantum Risk Analysis">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Quantum Risk Analysis">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{woerner2019risk,
+  title   = {Quantum Risk Analysis},
+  author  = {Woerner, Stefan and Egger, Daniel J.},
+  journal = {npj Quantum Information},
+  volume  = {5},
+  pages   = {15},
+  year    = {2019},
+  doi     = {10.1038/s41534-019-0130-6}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2019" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Forecasting Financial Crashes with Quantum Computing</h2>
+                <p class="pub__authors">Román Orús, Samuel Mugel, Enrique Lizaso</p>
+                <p class="pub__venue">Physical Review A 99, 060301 (2019)</p>
+              </div>
+              <span class="pub__year">2019</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Maps financial crash forecasting to a quantum annealing problem and tests the approach on near-term quantum processors.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.1103/PhysRevA.99.060301" target="_blank" rel="noopener" aria-label="Read paper: Forecasting Financial Crashes with Quantum Computing">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Forecasting Financial Crashes with Quantum Computing">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{orus2019crashes,
+  title   = {Forecasting Financial Crashes with Quantum Computing},
+  author  = {Or{\&#x27;u}s, Rom{\&#x27;a}n and Mugel, Samuel and Lizaso, Enrique},
+  journal = {Physical Review A},
+  volume  = {99},
+  pages   = {060301},
+  year    = {2019},
+  doi     = {10.1103/PhysRevA.99.060301}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2019" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Portfolio Rebalancing Experiments using the Quantum Alternating Operator Ansatz</h2>
+                <p class="pub__authors">Mark Hodson, Brendan Ruck, Hugh Ong, David Garvin, Stefan Dulman</p>
+                <p class="pub__venue">arXiv:1911.05296 [quant-ph] · 2019</p>
+              </div>
+              <span class="pub__year">2019</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Tests a discrete portfolio-rebalancing problem with the Quantum Alternating Operator Ansatz, including trading lots, nonlinear costs, and investment constraints.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/1911.05296" target="_blank" rel="noopener" aria-label="Read preprint: Portfolio Rebalancing Experiments using the Quantum Alternating Operator Ansatz">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Portfolio Rebalancing Experiments using the Quantum Alternating Operator Ansatz">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{hodson2019rebalancing,
+  title         = {Portfolio Rebalancing Experiments using the Quantum Alternating Operator Ansatz},
+  author        = {Hodson, Mark and Ruck, Brendan and Ong, Hugh and Garvin, David and Dulman, Stefan},
+  year          = {2019},
+  eprint        = {1911.05296},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/1911.05296}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2018" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Quantum Computational Finance: Quantum Algorithm for Portfolio Optimization</h2>
+                <p class="pub__authors">Patrick Rebentrost, Seth Lloyd</p>
+                <p class="pub__venue">arXiv:1811.03975 [quant-ph] · 2018</p>
+              </div>
+              <span class="pub__year">2018</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Gives a quantum algorithm for portfolio optimization with quantum access to historical returns, returning the optimal risk–return trade-off and allowing sampling from the optimal portfolio.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/1811.03975" target="_blank" rel="noopener" aria-label="Read preprint: Quantum Computational Finance: Quantum Algorithm for Portfolio Optimization">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Quantum Computational Finance: Quantum Algorithm for Portfolio Optimization">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{rebentrost2018portfolio,
+  title         = {Quantum Computational Finance: Quantum Algorithm for Portfolio Optimization},
+  author        = {Rebentrost, Patrick and Lloyd, Seth},
+  year          = {2018},
+  eprint        = {1811.03975},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/1811.03975}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2018" data-topic="finance">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Quantum finance</span>
+                </div>
+                <h2>Quantum Computational Finance: Monte Carlo Pricing of Financial Derivatives</h2>
+                <p class="pub__authors">Patrick Rebentrost, Brajesh Gupt, Thomas R. Bromley</p>
+                <p class="pub__venue">Physical Review A 98, 022321 (2018)</p>
+              </div>
+              <span class="pub__year">2018</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Shows how to prepare derivative-pricing distributions in quantum superposition and extract prices via amplitude estimation, the template for many later quantum Monte Carlo pricing proposals.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.1103/PhysRevA.98.022321" target="_blank" rel="noopener" aria-label="Read paper: Quantum Computational Finance: Monte Carlo Pricing of Financial Derivatives">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Quantum Computational Finance: Monte Carlo Pricing of Financial Derivatives">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{rebentrost2018montecarlo,
+  title   = {Quantum Computational Finance: Monte Carlo Pricing of Financial Derivatives},
+  author  = {Rebentrost, Patrick and Gupt, Brajesh and Bromley, Thomas R.},
+  journal = {Physical Review A},
+  volume  = {98},
+  pages   = {022321},
+  year    = {2018},
+  doi     = {10.1103/PhysRevA.98.022321}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2014" data-topic="selfstab">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Preprint</span>
+                  <span class="tag">Self-stabilization</span>
+                </div>
+                <h2>Self-Stabilizing Measurements for Noisy Metrology</h2>
+                <p class="pub__authors">Sai Vinjanampathy</p>
+                <p class="pub__venue">arXiv:1405.7673 [quant-ph] · 2014</p>
+              </div>
+              <span class="pub__year">2014</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Proposes a self-stabilizing measurement protocol for noisy qubits, combining rapid purification with Bayesian frequency estimation to stabilize the qubit while estimating phase.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://arxiv.org/abs/1405.7673" target="_blank" rel="noopener" aria-label="Read preprint: Self-Stabilizing Measurements for Noisy Metrology">Read preprint ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Self-Stabilizing Measurements for Noisy Metrology">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@misc{vinjanampathy2014measurements,
+  title         = {Self-Stabilizing Measurements for Noisy Metrology},
+  author        = {Vinjanampathy, Sai},
+  year          = {2014},
+  eprint        = {1405.7673},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  url           = {https://arxiv.org/abs/1405.7673}
+}</pre>
+          </article>
+
+          <article class="pub" data-pub data-year="2013" data-topic="selfstab">
+            <div class="pub__head">
+              <div>
+                <div class="note-card__top">
+                  <span class="note-tag">Journal</span>
+                  <span class="tag">Self-stabilization</span>
+                </div>
+                <h2>Self-Correcting Quantum Computers</h2>
+                <p class="pub__authors">H. Bombin, R. W. Chhajlany, M. Horodecki, M. A. Martin-Delgado</p>
+                <p class="pub__venue">New Journal of Physics 15, 055023 (2013)</p>
+              </div>
+              <span class="pub__year">2013</span>
+            </div>
+            <div class="pub__actions">
+              <details>
+                <summary>Summary</summary>
+                <p>Shows that local quantum Hamiltonian models can act as self-correcting quantum memories, giving conditions for topological stabilizer codes to resist thermal noise.</p>
+              </details>
+              <a class="btn btn-ghost" href="https://doi.org/10.1088/1367-2630/15/5/055023" target="_blank" rel="noopener" aria-label="Read paper: Self-Correcting Quantum Computers">Read paper ↗</a>
+              <button class="btn btn-ghost" type="button" data-copy-bib aria-label="Copy BibTeX for Self-Correcting Quantum Computers">Copy BibTeX</button>
+              <span class="copy-status" role="status"></span>
+            </div>
+            <pre class="bibtex" hidden>@article{bombin2013selfcorrecting,
+  title   = {Self-Correcting Quantum Computers},
+  author  = {Bombin, H. and Chhajlany, R. W. and Horodecki, M. and Martin-Delgado, M. A.},
+  journal = {New Journal of Physics},
+  volume  = {15},
+  number  = {5},
+  pages   = {055023},
+  year    = {2013},
+  doi     = {10.1088/1367-2630/15/5/055023}
+}</pre>
+          </article>
+        </div>
+
+        <div class="empty-state" data-pub-empty>
+          <strong>No publications match those filters.</strong>
+          Try a different topic or year, or reset the filters.
+        </div>
+
+        <div class="cta-band mt-lg" data-reveal>
+          <div>
+            <h2>Go to the primary sources</h2>
+            <p>Every entry links to arXiv, a DOI, or the publisher. For a living quantum-finance bibliography, start with the collection below.</p>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/siyuan-bruce/Quantum-Finance" target="_blank" rel="noopener">
+            Open the Quantum-Finance list
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="research.html">Research themes</a></li>
+            <li><a href="notes.html">Field notes</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="providers.html">Quantum providers</a></li>
+            <li><a href="about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="research.html#error-correction">Error correction</a></li>
+            <li><a href="research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="research.html#photonics">Photonics</a></li>
+            <li><a href="research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

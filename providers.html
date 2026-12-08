@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum Providers — Quantum Notes</title>
+  <meta name="description" content="A working directory of commercial quantum computing, cloud access, quantum security, and networking providers, reviewed December 2026.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/providers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quantum Providers — Quantum Notes">
+  <meta property="og:description" content="A working directory of commercial quantum computing, cloud access, quantum security, and networking providers, reviewed December 2026.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/providers.html">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quantum Providers — Quantum Notes">
+  <meta name="twitter:description" content="A working directory of commercial quantum computing, cloud access, quantum security, and networking providers, reviewed December 2026.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="providers">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Providers</span>
+        </nav>
+        <h1>Quantum market map</h1>
+        <p>
+          A working directory of commercial providers across quantum computing, cloud access,
+          quantum security, and networking. Last reviewed December 2026.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="callout pub-intro" data-reveal>
+          <span class="callout__label">How to read this list</span>
+          <p>
+            Compiled from public company information. The market moves quickly: acquisitions,
+            product names, and cloud offerings change. Inclusion is not an endorsement, and this
+            list is not exhaustive. <strong>Security</strong> covers QKD, QRNG, post-quantum
+            cryptography, and crypto-agility platforms; <strong>networking</strong> covers the
+            infrastructure that links quantum devices. Some companies span categories — IonQ also
+            appears in security through ID Quantique, and IBM and D-Wave run their own cloud services.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-group" role="group" aria-label="Filter providers by category">
+            <button class="chip" data-provider-filter="all" aria-pressed="true">All providers</button>
+            <button class="chip" data-provider-filter="computing" aria-pressed="false">Computing</button>
+            <button class="chip" data-provider-filter="cloud" aria-pressed="false">Cloud access</button>
+            <button class="chip" data-provider-filter="security" aria-pressed="false">Security</button>
+            <button class="chip" data-provider-filter="networking" aria-pressed="false">Networking</button>
+          </div>
+          <p class="results-note results-note--inline" data-provider-results aria-live="polite">31 providers</p>
+        </div>
+
+        <h2 class="sr-only">Provider directory</h2>
+
+        <div class="grid grid-3" data-providers>
+          <!-- Computing -->
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>IBM Quantum</h3>
+            <p>Superconducting processors, Qiskit, and cloud access through the IBM Quantum Platform.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Armonk, NY</span><a class="btn btn-ghost btn-sm" href="https://quantum.ibm.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>Google Quantum AI</h3>
+            <p>Superconducting processors, developer tools, and research access via Google Quantum AI.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Mountain View, CA</span><a class="btn btn-ghost btn-sm" href="https://quantumai.google/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>IonQ</h3>
+            <p>Trapped-ion systems offered through cloud and on-premises deployments, plus quantum networking through ID Quantique.</p>
+            <div class="provider-card__foot"><span class="provider-hq">College Park, MD</span><a class="btn btn-ghost btn-sm" href="https://ionq.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>Quantinuum</h3>
+            <p>Trapped-ion H-series systems with high-fidelity gates and the TKET/InQuanto software stack.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Broomfield, CO</span><a class="btn btn-ghost btn-sm" href="https://www.quantinuum.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>Rigetti Computing</h3>
+            <p>Superconducting processors and the QCS platform for cloud and on-premises access.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Berkeley, CA</span><a class="btn btn-ghost btn-sm" href="https://www.rigetti.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>D-Wave Quantum</h3>
+            <p>Quantum annealing systems and the Leap cloud service, with a gate-model roadmap.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Palo Alto, CA</span><a class="btn btn-ghost btn-sm" href="https://www.dwavesys.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>PsiQuantum</h3>
+            <p>Photonic fault-tolerant quantum computing, with large-scale systems planned in Brisbane and Chicago.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Palo Alto, CA</span><a class="btn btn-ghost btn-sm" href="https://www.psiquantum.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">Canada</span></div>
+            <h3>Xanadu</h3>
+            <p>Photonic quantum processors, the PennyLane software stack, and cloud access.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Toronto</span><a class="btn btn-ghost btn-sm" href="https://www.xanadu.ai/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">France</span></div>
+            <h3>Pasqal</h3>
+            <p>Neutral-atom processors and cloud/on-premises access for analog and gate-based workloads.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Massy</span><a class="btn btn-ghost btn-sm" href="https://pasqal.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>QuEra Computing</h3>
+            <p>Neutral-atom systems, including cloud access to Aquila and error-corrected architectures.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Boston, MA</span><a class="btn btn-ghost btn-sm" href="https://www.quera.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">USA</span></div>
+            <h3>Atom Computing</h3>
+            <p>Neutral-atom array systems for cloud and on-premises deployment.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Berkeley, CA</span><a class="btn btn-ghost btn-sm" href="https://atom-computing.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">Finland</span></div>
+            <h3>IQM Quantum Computers</h3>
+            <p>Superconducting quantum processors for on-premises and cloud deployment.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Espoo</span><a class="btn btn-ghost btn-sm" href="https://www.meetiqm.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">France</span></div>
+            <h3>Alice &amp; Bob</h3>
+            <p>Cat-qubit hardware designed to suppress bit flips and reduce error-correction overhead.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Paris</span><a class="btn btn-ghost btn-sm" href="https://alice-bob.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">Canada</span></div>
+            <h3>Photonic Inc.</h3>
+            <p>Silicon spin-photon modules for modular, networked quantum computing.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Vancouver</span><a class="btn btn-ghost btn-sm" href="https://www.photonic.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="computing">
+            <div class="provider-card__top"><span class="note-tag">Quantum computing</span><span class="provider-region">UK</span></div>
+            <h3>ORCA Computing</h3>
+            <p>Photonic quantum computing systems and software for data-center deployment.</p>
+            <div class="provider-card__foot"><span class="provider-hq">London</span><a class="btn btn-ghost btn-sm" href="https://www.orcacomputing.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <!-- Cloud access -->
+          <article class="card provider-card" data-provider data-topic="cloud">
+            <div class="provider-card__top"><span class="note-tag">Cloud access</span><span class="provider-region">USA</span></div>
+            <h3>Amazon Braket</h3>
+            <p>Managed access to multiple quantum hardware providers, simulators, and hybrid jobs.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Seattle, WA</span><a class="btn btn-ghost btn-sm" href="https://aws.amazon.com/braket/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="cloud">
+            <div class="provider-card__top"><span class="note-tag">Cloud access</span><span class="provider-region">USA</span></div>
+            <h3>Microsoft Azure Quantum</h3>
+            <p>Cloud access to quantum hardware and software, alongside quantum-safe cryptography tools.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Redmond, WA</span><a class="btn btn-ghost btn-sm" href="https://azure.microsoft.com/en-us/products/quantum" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="cloud">
+            <div class="provider-card__top"><span class="note-tag">Cloud access</span><span class="provider-region">USA</span></div>
+            <h3>qBraid</h3>
+            <p>Cloud-agnostic platform for running quantum programs across multiple backends.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Chicago, IL</span><a class="btn btn-ghost btn-sm" href="https://www.qbraid.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="cloud">
+            <div class="provider-card__top"><span class="note-tag">Cloud access</span><span class="provider-region">USA</span></div>
+            <h3>Strangeworks</h3>
+            <p>Enterprise platform for orchestrating quantum and quantum-inspired workloads.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Austin, TX</span><a class="btn btn-ghost btn-sm" href="https://strangeworks.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <!-- Security -->
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">Switzerland</span></div>
+            <h3>ID Quantique (IonQ)</h3>
+            <p>QKD, quantum random number generators, and single-photon detectors; majority-owned by IonQ since 2025.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Geneva</span><a class="btn btn-ghost btn-sm" href="https://www.idquantique.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">UK</span></div>
+            <h3>Toshiba Quantum Technology</h3>
+            <p>QKD systems and quantum-safe network deployments.</p>
+            <div class="provider-card__foot"><span class="provider-hq">London</span><a class="btn btn-ghost btn-sm" href="https://www.toshiba.eu/quantum/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">Australia</span></div>
+            <h3>QuintessenceLabs</h3>
+            <p>Quantum random number generation and quantum-safe key management.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Canberra</span><a class="btn btn-ghost btn-sm" href="https://www.quintessencelabs.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">UK</span></div>
+            <h3>PQShield</h3>
+            <p>Post-quantum cryptography software and hardware IP for migration.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Oxford</span><a class="btn btn-ghost btn-sm" href="https://pqshield.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">USA</span></div>
+            <h3>SandboxAQ</h3>
+            <p>Post-quantum cryptography migration, cryptographic inventory, and AI-driven security.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Palo Alto, CA</span><a class="btn btn-ghost btn-sm" href="https://www.sandboxaq.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">Canada</span></div>
+            <h3>evolutionQ</h3>
+            <p>Quantum-safe risk assessment, key management, and migration advisory.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Ottawa</span><a class="btn btn-ghost btn-sm" href="https://www.evolutionq.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">India</span></div>
+            <h3>QNu Labs</h3>
+            <p>QKD, QRNG, and post-quantum security products.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Bengaluru</span><a class="btn btn-ghost btn-sm" href="https://www.qnulabs.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">Singapore</span></div>
+            <h3>SpeQtral</h3>
+            <p>QKD systems and quantum network infrastructure, with Asia-Pacific deployments.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Singapore</span><a class="btn btn-ghost btn-sm" href="https://speqtralquantum.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="security">
+            <div class="provider-card__top"><span class="note-tag">Quantum security</span><span class="provider-region">USA</span></div>
+            <h3>QuSecure</h3>
+            <p>Post-quantum cryptography orchestration and crypto-agility software.</p>
+            <div class="provider-card__foot"><span class="provider-hq">San Mateo, CA</span><a class="btn btn-ghost btn-sm" href="https://www.qusecure.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <!-- Networking -->
+          <article class="card provider-card" data-provider data-topic="networking">
+            <div class="provider-card__top"><span class="note-tag">Networking</span><span class="provider-region">USA</span></div>
+            <h3>Aliro Quantum</h3>
+            <p>Quantum network design, simulation, and orchestration software.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Boston, MA</span><a class="btn btn-ghost btn-sm" href="https://www.aliroquantum.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="networking">
+            <div class="provider-card__top"><span class="note-tag">Networking</span><span class="provider-region">USA</span></div>
+            <h3>Qubitekk</h3>
+            <p>Quantum networking hardware and entanglement distribution systems.</p>
+            <div class="provider-card__foot"><span class="provider-hq">San Diego, CA</span><a class="btn btn-ghost btn-sm" href="https://www.qubitekk.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+
+          <article class="card provider-card" data-provider data-topic="networking">
+            <div class="provider-card__top"><span class="note-tag">Networking</span><span class="provider-region">UK</span></div>
+            <h3>Nu Quantum</h3>
+            <p>Quantum networking components and interconnects for modular systems.</p>
+            <div class="provider-card__foot"><span class="provider-hq">Cambridge</span><a class="btn btn-ghost btn-sm" href="https://www.nu-quantum.com/" target="_blank" rel="noopener">Website ↗</a></div>
+          </article>
+        </div>
+
+        <div class="empty-state" data-provider-empty>
+          <strong>No providers match that category.</strong>
+          Select “All providers” to see the full directory.
+        </div>
+
+        <div class="cta-band mt-lg" data-reveal>
+          <div>
+            <h2>Spotted something out of date?</h2>
+            <p>The quantum market changes quickly. Corrections, additions, and company updates are welcome.</p>
+          </div>
+          <a class="btn btn-primary" href="about.html#contact">
+            Suggest an update
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="research.html">Research themes</a></li>
+            <li><a href="notes.html">Field notes</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="providers.html">Quantum providers</a></li>
+            <li><a href="about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="research.html#error-correction">Error correction</a></li>
+            <li><a href="research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="research.html#photonics">Photonics</a></li>
+            <li><a href="research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

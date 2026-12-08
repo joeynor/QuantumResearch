@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum Notes — Research, explained</title>
+  <meta name="description" content="An open research notebook on quantum computing, quantum error correction, sensing, and the physics of information — written for the curious public.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Update these URLs if you rename the repository or add a custom domain. -->
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quantum Notes — Research, explained">
+  <meta property="og:description" content="An open research notebook on quantum computing, quantum error correction, sensing, and the physics of information — written for the curious public.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quantum Notes — Research, explained">
+  <meta name="twitter:description" content="An open research notebook on quantum computing, quantum error correction, sensing, and the physics of information — written for the curious public.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <canvas id="quantum-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-badge"><span class="pulse" aria-hidden="true"></span> Open research notebook · 2026</p>
+          <h1>Notes from the <span class="gradient-text">quantum frontier.</span></h1>
+          <p class="hero-lede">
+            I study how fragile quantum systems can be made useful — and write down what I learn
+            in plain language. This is a public record of the ideas, papers, and experiments
+            behind quantum computing, sensing, and the physics of information.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="research.html">
+              Explore the research
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn-ghost" href="notes.html">Read field notes</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>Research themes</dt><dd>06</dd></div>
+            <div><dt>Field notes</dt><dd>05</dd></div>
+            <div><dt>Papers &amp; reports</dt><dd>31</dd></div>
+            <div><dt>Provider profiles</dt><dd>31</dd></div>
+          </dl>
+        </div>
+
+        <aside class="equation-card" data-reveal>
+          <div class="equation-card__top"><span class="dot" aria-hidden="true"></span> Notebook / entry 00</div>
+          <p class="equation">iℏ ∂<sub>t</sub>|ψ⟩ = Ĥ|ψ⟩</p>
+          <p>
+            The Schrödinger equation is where every note here begins: a quantum state evolves
+            under a Hamiltonian, and measurement turns amplitudes into outcomes.
+          </p>
+          <dl>
+            <div><dt>Currently</dt><dd>Error correction</dd></div>
+            <div><dt>Also</dt><dd>Photonic hardware</dd></div>
+            <div><dt>Approach</dt><dd>Explain, cite, verify</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Focus areas -->
+    <section class="section" id="focus">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text" data-reveal>
+            <p class="eyebrow">Focus areas</p>
+            <h2 class="section-title">Six questions I keep returning to</h2>
+            <p class="section-desc">
+              Quantum research is broad, so this notebook is organised around the problems that
+              connect hardware, theory, and measurement.
+            </p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="research.html" data-reveal>All research themes →</a>
+        </div>
+
+        <div class="grid grid-3">
+          <a class="card" href="research.html#error-correction" data-reveal>
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/>
+                <rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M17.5 14v7M14 17.5h7"/>
+              </svg>
+            </span>
+            <h3>Quantum error correction</h3>
+            <p>How redundant encoding protects logical qubits from noise — surface codes, decoders, and the threshold theorem.</p>
+            <span class="card__link">Read theme →</span>
+          </a>
+
+          <a class="card" href="research.html#hardware" data-reveal data-reveal-delay="1">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="3.2"/>
+                <path d="M12 4v3M12 17v3M4 12h3M17 12h3"/>
+              </svg>
+            </span>
+            <h3>Superconducting qubits</h3>
+            <p>Transmons, Josephson junctions, dilution refrigerators, and the engineering that keeps coherence alive.</p>
+            <span class="card__link">Read theme →</span>
+          </a>
+
+          <a class="card" href="research.html#photonics" data-reveal data-reveal-delay="2">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12h4l2-6 4 12 3-9 2 3h3"/>
+              </svg>
+            </span>
+            <h3>Photonic quantum information</h3>
+            <p>Photons as flying qubits: linear optics, cluster states, fusion measurements, and the loss problem.</p>
+            <span class="card__link">Read theme →</span>
+          </a>
+
+          <a class="card" href="research.html#sensing" data-reveal>
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="2.2"/><path d="M5.5 12a6.5 6.5 0 0 1 13 0M7.8 12a4.2 4.2 0 0 1 8.4 0M3.2 12a8.8 8.8 0 0 1 17.6 0"/>
+              </svg>
+            </span>
+            <h3>Quantum sensing</h3>
+            <p>Using coherence as a probe: NV centres, atomic clocks, interferometry, and precision beyond classical limits.</p>
+            <span class="card__link">Read theme →</span>
+          </a>
+
+          <a class="card" href="research.html#algorithms" data-reveal data-reveal-delay="1">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/>
+                <path d="M7 6h10M6.2 7.7l4.6 8.6M17.8 7.7l-4.6 8.6"/>
+              </svg>
+            </span>
+            <h3>Algorithms &amp; complexity</h3>
+            <p>What quantum computers can and cannot speed up — from Shor and Grover to the limits of NISQ heuristics.</p>
+            <span class="card__link">Read theme →</span>
+          </a>
+
+          <a class="card" href="research.html#atoms" data-reveal data-reveal-delay="2">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="2.2"/>
+                <ellipse cx="12" cy="12" rx="9.4" ry="4" transform="rotate(28 12 12)"/>
+                <ellipse cx="12" cy="12" rx="9.4" ry="4" transform="rotate(-28 12 12)"/>
+              </svg>
+            </span>
+            <h3>Neutral atoms &amp; ions</h3>
+            <p>Rydberg arrays and trapped ions as a different route to scalable, reconfigurable quantum processors.</p>
+            <span class="card__link">Read theme →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent notes -->
+    <section class="section section--tight" id="latest">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text" data-reveal>
+            <p class="eyebrow">From the notebook</p>
+            <h2 class="section-title">Recent field notes</h2>
+            <p class="section-desc">
+              Synthesis notes built from the bibliography — not one paper at a time, but what a
+              group of papers adds up to, and where the evidence stops.
+            </p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="notes.html" data-reveal>Browse all notes →</a>
+        </div>
+
+        <div class="grid grid-3">
+          <a class="card note-card" href="notes/quantum-power-grids.html" data-reveal>
+            <div class="note-card__top">
+              <span class="note-tag">Power systems</span>
+            </div>
+            <h3>Quantum optimization for power grids</h3>
+            <p>Two 2026 studies test hybrid algorithms on grid problems. The encoding matters more than the qubit count.</p>
+            <div class="note-meta">
+              <time datetime="2026-12-08">8 Dec 2026</time>
+              <span>11 min read</span>
+            </div>
+          </a>
+
+          <a class="card note-card" href="notes/quantum-finance.html" data-reveal data-reveal-delay="1">
+            <div class="note-card__top">
+              <span class="note-tag">Quantum finance</span>
+            </div>
+            <h3>Quantum finance beyond the demo</h3>
+            <p>Pricing, risk, fraud, and settlement have all been demonstrated at small scale. Production is another problem.</p>
+            <div class="note-meta">
+              <time datetime="2026-12-06">6 Dec 2026</time>
+              <span>13 min read</span>
+            </div>
+          </a>
+
+          <a class="card note-card" href="notes/oil-palm-quantum-imaging.html" data-reveal data-reveal-delay="2">
+            <div class="note-card__top">
+              <span class="note-tag">Agriculture</span>
+            </div>
+            <h3>Quantum image processing for oil palm</h3>
+            <p>A small but real literature on drone imagery, QHED, QCNN, and VQC — read with the caveats attached.</p>
+            <div class="note-meta">
+              <time datetime="2026-12-04">4 Dec 2026</time>
+              <span>10 min read</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text" data-reveal>
+            <p class="eyebrow">Method</p>
+            <h2 class="section-title">How these notes are made</h2>
+          </div>
+        </div>
+        <div class="principles" data-reveal>
+          <div class="principle">
+            <span class="principle__num">01 / Explain</span>
+            <h3>Plain language first</h3>
+            <p>Intuition before formalism. If an idea cannot be stated simply, it is not yet understood.</p>
+          </div>
+          <div class="principle">
+            <span class="principle__num">02 / Source</span>
+            <h3>Cite the literature</h3>
+            <p>Claims link to papers, preprints, and reviews — including the ones that disagree.</p>
+          </div>
+          <div class="principle">
+            <span class="principle__num">03 / Qualify</span>
+            <h3>Show the uncertainty</h3>
+            <p>Hardware numbers are noisy and roadmaps slip. Notes separate what is measured from what is hoped.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2>Questions, corrections, or collaboration?</h2>
+            <p>I welcome careful criticism and pointers to work I have missed. The best notes improve when someone checks them.</p>
+          </div>
+          <a class="btn btn-primary" href="about.html#contact">
+            Contact me
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="research.html">Research themes</a></li>
+            <li><a href="notes.html">Field notes</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="providers.html">Quantum providers</a></li>
+            <li><a href="about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="research.html#error-correction">Error correction</a></li>
+            <li><a href="research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="research.html#photonics">Photonics</a></li>
+            <li><a href="research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

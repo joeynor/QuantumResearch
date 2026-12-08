@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Themes — Quantum Notes</title>
+  <meta name="description" content="Six connected research themes: quantum error correction, superconducting qubits, photonics, sensing, algorithms, and neutral atoms.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/research.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research Themes — Quantum Notes">
+  <meta property="og:description" content="Six connected research themes: quantum error correction, superconducting qubits, photonics, sensing, algorithms, and neutral atoms.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/research.html">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Research Themes — Quantum Notes">
+  <meta name="twitter:description" content="Six connected research themes: quantum error correction, superconducting qubits, photonics, sensing, algorithms, and neutral atoms.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="research">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Research</span>
+        </nav>
+        <h1>Research themes</h1>
+        <p>
+          Quantum information science is usually taught as a stack of separate subjects. In
+          practice the interesting problems sit between them. These are the threads I follow,
+          with the open questions that keep them alive.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <article class="theme-block" id="error-correction">
+          <div class="theme-block__aside" data-reveal>
+            <span class="theme-index">Theme 01</span>
+            <h2>Quantum error correction</h2>
+            <p>
+              A single qubit is never isolated. Error correction asks a different question from
+              “how do we build a perfect qubit?” — namely, “how do we compute reliably with
+              imperfect ones?”
+            </p>
+            <div class="theme-tags">
+              <span class="tag">Stabilizer codes</span>
+              <span class="tag">Surface codes</span>
+              <span class="tag">Decoders</span>
+              <span class="tag">Fault tolerance</span>
+            </div>
+          </div>
+          <div class="theme-block__body" data-reveal data-reveal-delay="1">
+            <p>
+              The central idea is redundancy without copying: a logical qubit is spread across
+              many physical qubits so that local errors can be detected by measuring parity
+              checks, without measuring — and therefore collapsing — the encoded information.
+              Whether this works at scale depends on the physical error rate sitting below a
+              code-specific <strong>threshold</strong>.
+            </p>
+            <p>
+              Most of the current work is about the gap between theory and hardware: real noise
+              is correlated, biased, and drift-prone, while decoders are often designed for
+              simpler models. Closing that gap is as much a systems problem as a mathematical one.
+            </p>
+            <ul class="question-list">
+              <li>How do real, correlated noise sources change the effective threshold?</li>
+              <li>Can real-time decoding keep up with microsecond-scale error correction cycles?</li>
+              <li>Which logical operations are cheapest to make fault-tolerant in practice?</li>
+            </ul>
+            <div class="theme-tags">
+              <a class="tag tag--link" href="notes/quantum-self-stabilization.html">Related note: Self-stabilization →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="theme-block" id="hardware">
+          <div class="theme-block__aside" data-reveal>
+            <span class="theme-index">Theme 02</span>
+            <h2>Superconducting qubits</h2>
+            <p>
+              Circuits cooled to millikelvin temperatures behave like artificial atoms. They are
+              the most mature solid-state platform — and a masterclass in controlled noise.
+            </p>
+            <div class="theme-tags">
+              <span class="tag">Transmons</span>
+              <span class="tag">Josephson junctions</span>
+              <span class="tag">Cryogenics</span>
+              <span class="tag">Control electronics</span>
+            </div>
+          </div>
+          <div class="theme-block__body" data-reveal data-reveal-delay="1">
+            <p>
+              A transmon encodes a qubit in the two lowest energy levels of a nonlinear
+              microwave circuit. The Josephson junction supplies the nonlinearity that lets us
+              address those levels selectively, while the large shunt capacitance makes the
+              circuit insensitive to charge noise. The result is a qubit with coherence times in
+              the tens to hundreds of microseconds.
+            </p>
+            <p>
+              Scaling is not just “more qubits.” It means wiring hundreds of control lines,
+              keeping the mixing chamber cold, suppressing crosstalk, and calibrating every gate
+              faster than the device drifts. The engineering budget often dominates the physics.
+            </p>
+            <ul class="question-list">
+              <li>Which material interfaces limit T₁, and how reproducible are they across wafers?</li>
+              <li>Can cryogenic control and readout move into the fridge without adding heat?</li>
+              <li>How should architectures trade connectivity against crosstalk and yield?</li>
+            </ul>
+
+          </div>
+        </article>
+
+        <article class="theme-block" id="photonics">
+          <div class="theme-block__aside" data-reveal>
+            <span class="theme-index">Theme 03</span>
+            <h2>Photonic quantum information</h2>
+            <p>
+              Photons are the natural flying qubits: they carry information at the speed of light
+              and survive at room temperature. The catch is that they rarely interact with each
+              other.
+            </p>
+            <div class="theme-tags">
+              <span class="tag">Linear optics</span>
+              <span class="tag">Cluster states</span>
+              <span class="tag">Fusion</span>
+              <span class="tag">Single-photon sources</span>
+            </div>
+          </div>
+          <div class="theme-block__body" data-reveal data-reveal-delay="1">
+            <p>
+              Because two photons do not naturally interact, photonic architectures push the
+              nonlinearity into measurement: entangled cluster states are prepared ahead of time,
+              and computation proceeds by measuring qubits and feeding forward the outcomes.
+              This measurement-based model turns the hard problem into one of generating,
+              routing, and detecting single photons with very low loss.
+            </p>
+            <p>
+              Loss is the dominant error channel, and it is brutal: a photon lost is an erasure,
+              but the probability compounds with every component. Much of the field’s progress is
+              therefore in sources, detectors, and error-correcting codes that tolerate erasure.
+            </p>
+            <ul class="question-list">
+              <li>Can deterministic single-photon sources reach the needed indistinguishability at scale?</li>
+              <li>How much fusion and multiplexing is required to cross fault-tolerance thresholds?</li>
+              <li>What is the best co-design of photonic chip, source, and detector?</li>
+            </ul>
+
+          </div>
+        </article>
+
+        <article class="theme-block" id="sensing">
+          <div class="theme-block__aside" data-reveal>
+            <span class="theme-index">Theme 04</span>
+            <h2>Quantum sensing &amp; metrology</h2>
+            <p>
+              Sometimes the most useful quantum technology is not a computer. Coherent systems
+              can measure fields, forces, and frequencies with a precision classical devices
+              cannot reach.
+            </p>
+            <div class="theme-tags">
+              <span class="tag">NV centres</span>
+              <span class="tag">Atomic clocks</span>
+              <span class="tag">Interferometry</span>
+              <span class="tag">Nanoscale NMR</span>
+            </div>
+          </div>
+          <div class="theme-block__body" data-reveal data-reveal-delay="1">
+            <p>
+              A quantum sensor uses a controlled quantum system as a transducer: an external
+              field shifts its energy levels or accumulates a phase, and the readout turns that
+              shift into a measurement. The sensitivity improves with coherent interrogation time
+              and with the number of independent probes.
+            </p>
+            <p>
+              What makes the field exciting is the range. Nitrogen-vacancy centres in diamond
+              operate at room temperature and can resolve magnetic fields from single spins;
+              atomic clocks define the second; interferometers detect gravitational waves. The
+              common thread is the same: protect coherence long enough to let a tiny signal grow.
+            </p>
+            <ul class="question-list">
+              <li>How can nanoscale sensors be made reproducible and calibratable outside the lab?</li>
+              <li>Where does quantum advantage survive realistic noise and finite readout fidelity?</li>
+              <li>Can sensing arrays be scaled without crosstalk between probes?</li>
+            </ul>
+
+          </div>
+        </article>
+
+        <article class="theme-block" id="algorithms">
+          <div class="theme-block__aside" data-reveal>
+            <span class="theme-index">Theme 05</span>
+            <h2>Algorithms &amp; complexity</h2>
+            <p>
+              Quantum computers are not universally faster. Understanding the boundary between
+              provable speedups and hopeful heuristics is one of the most important — and most
+              misrepresented — parts of the field.
+            </p>
+            <div class="theme-tags">
+              <span class="tag">Shor</span>
+              <span class="tag">Grover</span>
+              <span class="tag">Simulation</span>
+              <span class="tag">NISQ</span>
+            </div>
+          </div>
+          <div class="theme-block__body" data-reveal data-reveal-delay="1">
+            <p>
+              The strongest results are structural: period finding underlies Shor’s factoring
+              algorithm, amplitude amplification gives Grover’s quadratic speedup, and quantum
+              simulation may let us explore fermionic systems that defeat classical methods.
+              Each speedup comes with assumptions about input models, error rates, and what counts
+              as a fair classical comparison.
+            </p>
+            <p>
+              In the near term, the honest framing is not “quantum advantage everywhere.” It is a
+              search for narrow, well-characterised problems where today’s noisy devices can
+              produce trustworthy results — and for better ways to verify that they did.
+            </p>
+            <ul class="question-list">
+              <li>Which application benchmarks remain compelling after full error-correction overhead?</li>
+              <li>How can near-term results be verified without classical simulation?</li>
+              <li>What does a fair classical-versus-quantum comparison look like in 2026?</li>
+            </ul>
+            <div class="theme-tags">
+              <a class="tag tag--link" href="notes/quantum-power-grids.html">Related note: Grid optimization →</a>
+              <a class="tag tag--link" href="notes/quantum-finance.html">Related note: Quantum finance →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="theme-block" id="atoms">
+          <div class="theme-block__aside" data-reveal>
+            <span class="theme-index">Theme 06</span>
+            <h2>Neutral atoms &amp; trapped ions</h2>
+            <p>
+              Atoms are identical, well isolated, and available in large arrays. Two very
+              different platforms exploit that: laser-cooled neutral atoms and electromagnetically
+              trapped ions.
+            </p>
+            <div class="theme-tags">
+              <span class="tag">Rydberg arrays</span>
+              <span class="tag">Optical tweezers</span>
+              <span class="tag">Ion traps</span>
+              <span class="tag">Reconfigurability</span>
+            </div>
+          </div>
+          <div class="theme-block__body" data-reveal data-reveal-delay="1">
+            <p>
+              Neutral-atom processors arrange atoms in optical tweezers and excite them to
+              Rydberg states, where strong long-range interactions mediate entangling gates. The
+              array can be reconfigured mid-circuit by moving tweezers, which is a striking
+              architectural advantage: connectivity becomes a software choice rather than a fixed
+              wiring diagram.
+            </p>
+            <p>
+              Trapped ions take the opposite trade: excellent coherence and all-to-all
+              connectivity within a small chain, at the cost of slower gates and harder scaling.
+              Both platforms are converging on the same system-level questions — calibration,
+              readout, and how to shuttle information without disturbing it.
+            </p>
+            <ul class="question-list">
+              <li>How fast can atoms be moved and re-arranged without heating or loss?</li>
+              <li>What limits Rydberg gate fidelity, and how uniform can arrays become?</li>
+              <li>Can ion shuttling scale to modular, networked processors?</li>
+            </ul>
+            <div class="theme-tags">
+              <a class="tag tag--link" href="publications.html">Related reading: Publications →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2>Working on one of these problems?</h2>
+            <p>I am always interested in comparing notes, especially where experiment and theory disagree.</p>
+          </div>
+          <a class="btn btn-primary" href="about.html#contact">
+            Start a conversation
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="research.html">Research themes</a></li>
+            <li><a href="notes.html">Field notes</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="providers.html">Quantum providers</a></li>
+            <li><a href="about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="research.html#error-correction">Error correction</a></li>
+            <li><a href="research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="research.html#photonics">Photonics</a></li>
+            <li><a href="research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

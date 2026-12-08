@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field Notes — Quantum Notes</title>
+  <meta name="description" content="Five synthesis notes on quantum power-grid optimization, quantum finance, oil-palm imaging, agriculture, and self-stabilization.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/notes.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Field Notes — Quantum Notes">
+  <meta property="og:description" content="Five synthesis notes on quantum power-grid optimization, quantum finance, oil-palm imaging, agriculture, and self-stabilization.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/notes.html">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Field Notes — Quantum Notes">
+  <meta name="twitter:description" content="Five synthesis notes on quantum power-grid optimization, quantum finance, oil-palm imaging, agriculture, and self-stabilization.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="notes">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Notes</span>
+        </nav>
+        <h1>Field notes</h1>
+        <p>
+          Five synthesis notes drawn from the 31 papers in the bibliography: power-grid optimization,
+          quantum finance, oil-palm imaging, agriculture and agri-food, and self-stabilization. Each
+          note links the primary sources and separates what is demonstrated from what is still open.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-group" role="group" aria-label="Filter notes by topic">
+            <button class="chip" data-filter="all" aria-pressed="true">All notes</button>
+            <button class="chip" data-filter="power-systems" aria-pressed="false">Power systems</button>
+            <button class="chip" data-filter="quantum-finance" aria-pressed="false">Quantum finance</button>
+            <button class="chip" data-filter="agriculture" aria-pressed="false">Agriculture</button>
+            <button class="chip" data-filter="self-stabilization" aria-pressed="false">Self-stabilization</button>
+          </div>
+
+          <label class="search-field">
+            <span class="sr-only">Search notes</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/>
+            </svg>
+            <input type="search" placeholder="Search notes…" data-note-search autocomplete="off">
+          </label>
+        </div>
+
+        <p class="results-note" data-results-note aria-live="polite">5 notes</p>
+
+        <h2 class="sr-only">All field notes</h2>
+
+        <div class="grid grid-2" data-notes-grid>
+          <a class="card note-card" href="notes/quantum-power-grids.html"
+             data-note data-tags="power-systems"
+             data-search="power grid quantum optimization AC OPF unit commitment distribution reconfiguration cycle edge QAOA benchmark">
+            <div class="note-card__top">
+              <span class="note-tag">Power systems</span>
+            </div>
+            <h3>Quantum optimization for power grids: what the first real benchmarks show</h3>
+            <p>
+              Two 2026 studies test hybrid algorithms on distribution reconfiguration and AC optimal
+              power flow. The interesting result is not a speedup — it is how much the encoding
+              matters.
+            </p>
+            <div class="note-meta">
+              <time datetime="2026-12-08">8 Dec 2026</time>
+              <span>11 min read</span>
+            </div>
+          </a>
+
+          <a class="card note-card" href="notes/quantum-finance.html"
+             data-note data-tags="quantum-finance"
+             data-search="quantum finance portfolio optimization option pricing risk credit fraud transaction settlement payments amplitude estimation">
+            <div class="note-card__top">
+              <span class="note-tag">Quantum finance</span>
+            </div>
+            <h3>Quantum finance beyond the demo: what the papers actually establish</h3>
+            <p>
+              Portfolio optimization, option pricing, risk, fraud, and settlement have all been
+              demonstrated at small scale. The hard parts are data, error correction, and fair
+              comparison.
+            </p>
+            <div class="note-meta">
+              <time datetime="2026-12-06">6 Dec 2026</time>
+              <span>13 min read</span>
+            </div>
+          </a>
+
+          <a class="card note-card" href="notes/oil-palm-quantum-imaging.html"
+             data-note data-tags="agriculture"
+             data-search="oil palm plantation quantum image processing QHED QCNN VQC drone imagery disease detection">
+            <div class="note-card__top">
+              <span class="note-tag">Agriculture</span>
+            </div>
+            <h3>Quantum image processing for oil palm: a five-paper reality check</h3>
+            <p>
+              There is a real, if small, literature on quantum image processing for oil palm
+              plantations. It is promising as a testbed — but not yet evidence of agronomic advantage.
+            </p>
+            <div class="note-meta">
+              <time datetime="2026-12-04">4 Dec 2026</time>
+              <span>10 min read</span>
+            </div>
+          </a>
+
+          <a class="card note-card" href="notes/quantum-agriculture.html"
+             data-note data-tags="agriculture"
+             data-search="quantum agriculture agri-food supply chain precision farming cold chain sensor networks simulation review">
+            <div class="note-card__top">
+              <span class="note-tag">Agriculture</span>
+            </div>
+            <h3>Quantum computing in agriculture and agri-food: pilots, simulations, and products</h3>
+            <p>
+              Reviews agree the field is early. The useful question is which narrow problems have a
+              credible path from simulation to field deployment.
+            </p>
+            <div class="note-meta">
+              <time datetime="2026-12-02">2 Dec 2026</time>
+              <span>12 min read</span>
+            </div>
+          </a>
+
+          <a class="card note-card" href="notes/quantum-self-stabilization.html"
+             data-note data-tags="self-stabilization"
+             data-search="self-stabilizing quantum algorithm token ring distributed computing measurement decoder subspace correction self-correcting memory">
+            <div class="note-card__top">
+              <span class="note-tag">Self-stabilization</span>
+            </div>
+            <h3>Self-stabilizing algorithms meet quantum: an early map</h3>
+            <p>
+              Only a handful of papers connect self-stabilization with quantum systems, and they mean
+              different things by it. Here is how the pieces fit.
+            </p>
+            <div class="note-meta">
+              <time datetime="2026-11-28">28 Nov 2026</time>
+              <span>9 min read</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="empty-state" data-empty-state>
+          <strong>No notes match that search.</strong>
+          Try a broader term, or clear the filters to see everything.
+        </div>
+
+        <div class="cta-band mt-lg" data-reveal>
+          <div>
+            <h2>Follow the thread</h2>
+            <p>New notes are added as I finish reading, reproducing, or arguing with a result. Corrections are always welcome.</p>
+          </div>
+          <a class="btn btn-primary" href="about.html#contact">
+            Suggest a topic
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="research.html">Research themes</a></li>
+            <li><a href="notes.html">Field notes</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="providers.html">Quantum providers</a></li>
+            <li><a href="about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="research.html#error-correction">Error correction</a></li>
+            <li><a href="research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="research.html#photonics">Photonics</a></li>
+            <li><a href="research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

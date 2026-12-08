@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum computing in agriculture and agri-food: pilots, simulations, and products — Quantum Notes</title>
+  <meta name="description" content="A synthesis of quantum computing in agriculture and agri-food: reviews, supply-chain optimization, precision farming, sensing, and how to distinguish simulations from field evidence.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://joeynor.github.io/QuantumResearch/notes/quantum-agriculture.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Quantum computing in agriculture and agri-food: pilots, simulations, and products — Quantum Notes">
+  <meta property="og:description" content="A synthesis of quantum computing in agriculture and agri-food: reviews, supply-chain optimization, precision farming, sensing, and how to distinguish simulations from field evidence.">
+  <meta property="og:url" content="https://joeynor.github.io/QuantumResearch/notes/quantum-agriculture.html">
+  <meta property="og:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantum Notes — notes from the quantum frontier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quantum computing in agriculture and agri-food: pilots, simulations, and products — Quantum Notes">
+  <meta name="twitter:description" content="A synthesis of quantum computing in agriculture and agri-food: reviews, supply-chain optimization, precision farming, sensing, and how to distinguish simulations from field evidence.">
+  <meta name="twitter:image" content="https://joeynor.github.io/QuantumResearch/assets/og-image.png">
+
+  <link rel="stylesheet" href="../css/styles.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="notes">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="progress-bar" data-progress aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Quantum Notes — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+          <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+          <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+        </svg>
+        <span class="brand-text">Quantum <span>Notes</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" data-nav="home" href="../index.html">Home</a></li>
+          <li><a class="nav-link" data-nav="research" href="../research.html">Research</a></li>
+          <li><a class="nav-link" data-nav="notes" href="../notes.html">Notes</a></li>
+          <li><a class="nav-link" data-nav="publications" href="../publications.html">Publications</a></li>
+          <li><a class="nav-link" data-nav="providers" href="../providers.html">Providers</a></li>
+          <li><a class="nav-link" data-nav="about" href="../about.html">About</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="../about.html#contact">Get in touch</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+          <a href="../notes.html">Notes</a><span aria-hidden="true">/</span>
+          <span>Agriculture</span>
+        </nav>
+        <div class="note-card__top">
+          <span class="note-tag">Agriculture</span>
+        </div>
+        <h1>Quantum computing in agriculture and agri-food: pilots, simulations, and products</h1>
+        <p class="article-deck">Reviews agree the field is early. The useful question is which narrow problems have a credible path from simulation to field deployment.</p>
+        <div class="article-meta">
+          <time datetime="2026-12-02">2 December 2026</time>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>Rizal</span>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>12 min read</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-wrap">
+      <article class="article-body" data-article-body>
+        <p>
+          Agriculture is a compelling quantum-computing application area because the problems are real
+          and the data are messy. It is also an area where it is easy to mistake a simulation for a
+          product. The recent literature is best read as a map of candidate problems, not a set of
+          deployed systems.
+        </p>
+
+        <h2 id="clusters">Four application clusters</h2>
+        <ul>
+          <li><strong>Remote sensing and imaging.</strong> Tree classification, edge detection, disease screening, and land-use analysis. See the <a href="oil-palm-quantum-imaging.html">oil-palm note</a> for the most direct crop-specific examples.</li>
+          <li><strong>Supply chains and logistics.</strong> Perishable-goods routing, cold-chain design, inventory, and traceability, often framed as constrained optimization.</li>
+          <li><strong>Precision farming.</strong> Irrigation, fertilizer allocation, sensor calibration, and resource scheduling.</li>
+          <li><strong>Simulation and bioinformatics.</strong> Breeding pipelines, genome assembly, soil and climate modelling, and resource recovery from agricultural waste.</li>
+        </ul>
+
+        <h2 id="reviews">What the reviews agree on</h2>
+        <p>
+          Maraveas et al. review quantum computing for smart agriculture, focusing on crop management
+          and yield optimization. Souza et al. survey digital agriculture across bioinformatics,
+          remote sensing, climate modelling, and smart farming, and frame adoption as a strategic
+          capability rather than a near-term replacement. Pook et al. assess a broader set of
+          agricultural and life-science problems, including agri-food supply chains, linear systems in
+          animal breeding, satellite-image classification, waste-stream simulation, and genome
+          assembly.
+        </p>
+        <p>
+          The common conclusions are consistent. Current hardware is limited, error rates are high,
+          and many applications are still algorithmic proposals. The realistic role is a complement to
+          classical computing: a quantum subroutine inside a classical pipeline, used where the
+          problem structure is favorable.
+        </p>
+
+        <h2 id="examples">Supply chain and precision farming</h2>
+        <h3>Cold-chain logistics as a binary quadratic model</h3>
+        <p>
+          Solanki et al. formulate an agri-food supply-chain problem as a binary quadratic model and
+          test hybrid QAOA on two scenarios: wheat shipments during the Black Sea port disruption and
+          Chilean salmon exports. The paper also discusses blockchain-enabled traceability and
+          compliance with WTO SPS and Codex Alimentarius rules. The combination is telling: the
+          optimization is only useful if the surrounding verification and regulatory workflow works.
+        </p>
+
+        <h3>Precision farming as a simulation</h3>
+        <p>
+          AlSagri et al. propose QYieldOpt, a hybrid framework combining QAOA-style resource allocation,
+          quantum gradient allocation for fertilizer dosage, and quantum sensor feedback calibration.
+          The reported improvements come from simulation and emulation with realistic agricultural
+          data, not from a field deployment. The authors are explicit that field trials are still
+          needed.
+        </p>
+
+        <h3>An agri-ledger built on synthetic data</h3>
+        <p>
+          Harsha Kumar et al. present a quantum-enhanced agri-ledger that combines a modelled quantum-dot
+          VOC sensor, federated learning, and a proof-of-sustainable-practice consensus mechanism. It is
+          a conceptual blueprint evaluated on a synthetic dataset. The architecture is interesting; the
+          evidence is simulation-based.
+        </p>
+
+        <h2 id="evidence">Simulation is not deployment</h2>
+        <table class="data-table">
+          <caption>Evidence levels are my reading of the papers’ stated validation. They are not claims about future potential.</caption>
+          <thead>
+            <tr><th>Work</th><th>Setting</th><th>Evidence level</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Maraveas et al. 2024</td><td>Smart agriculture review</td><td>Literature synthesis</td></tr>
+            <tr><td>Pook et al. 2025</td><td>Agriculture and life sciences review</td><td>Literature synthesis</td></tr>
+            <tr><td>Souza et al. 2024</td><td>Digital agriculture review</td><td>Literature synthesis</td></tr>
+            <tr><td>Solanki et al. 2025</td><td>Cold-chain case studies</td><td>Modelled scenarios</td></tr>
+            <tr><td>AlSagri et al. 2025</td><td>Precision-farming framework</td><td>Simulation and emulation</td></tr>
+            <tr><td>Harsha Kumar et al. 2026</td><td>Agri-ledger</td><td>Synthetic-data simulation</td></tr>
+          </tbody>
+        </table>
+        <p>
+          Three questions cut through most of the hype. Was the quantum step run on hardware, on a
+          simulator, or only modelled? Was the classical baseline tuned with the same effort? And does
+          the claimed benefit survive the data-acquisition and integration costs?
+        </p>
+
+        <div class="callout">
+          <span class="callout__label">A useful distinction</span>
+          <p>
+            “Quantum-inspired” usually means a classical algorithm derived from a quantum idea. It can
+            be valuable, but it is not evidence that quantum hardware is needed. Keep that label
+            separate from “run on a quantum processor.”
+          </p>
+        </div>
+
+        <h2 id="start">Where to start</h2>
+        <p>
+          If I were building in this space, I would pick one narrow subproblem with a measurable
+          objective: a routing instance, a small allocation problem, or a classification task with a
+          strong classical baseline. I would instrument the whole pipeline, including data loading and
+          readout, and report the quantum step separately from the classical orchestration.
+        </p>
+        <p>
+          The most credible near-term results will probably look boring: a hybrid workflow that saves a
+          little time on a constrained subproblem, with a careful error analysis. That would be more
+          valuable than another framework paper claiming broad transformation.
+        </p>
+
+        <h2 id="reading">Further reading</h2>
+        <ul>
+          <li><a href="https://doi.org/10.1016/j.compag.2024.108680" target="_blank" rel="noopener">Maraveas et al., “Harnessing quantum computing for smart agriculture,” Computers and Electronics in Agriculture 218, 108680 (2024).</a></li>
+          <li><a href="https://doi.org/10.1016/j.compag.2025.110332" target="_blank" rel="noopener">Pook et al., “Assessing the potential of quantum computing in agriculture,” Computers and Electronics in Agriculture 235, 110332 (2025).</a></li>
+          <li><a href="https://doi.org/10.1590/s1678-3921.pab2024.v59.03753" target="_blank" rel="noopener">Souza et al., “Quantum computing: current and potential applications in digital agriculture,” Pesquisa Agropecuária Brasileira 59, e03753 (2024).</a></li>
+          <li><a href="https://doi.org/10.4018/979-8-3373-3957-3.ch007" target="_blank" rel="noopener">Solanki et al., “Quantum-Enhanced Agricultural Supply Chain Optimization,” in Revolutionizing Sustainable Food Production With Quantum Computing (2025).</a></li>
+          <li><a href="https://doi.org/10.1186/s13677-025-00769-2" target="_blank" rel="noopener">AlSagri et al., “Optimizing resource allocation in precision farming using quantum enhanced algorithms and quantum sensor networks,” Journal of Cloud Computing 14, 47 (2025).</a></li>
+          <li><a href="https://doi.org/10.3389/fagro.2026.1768500" target="_blank" rel="noopener">Harsha Kumar et al., “The quantum-enhanced agri-ledger,” Frontiers in Agronomy 8, 1768500 (2026).</a></li>
+        </ul>
+
+        <div class="article-foot">
+          <p><strong>Built from:</strong> the papers linked under “Further reading”. Summaries and judgements are mine; source claims remain with the authors.</p>
+          <p>By Rizal · Last revised 2 December 2026</p>
+        </div>
+      </article>
+
+      <aside class="article-aside">
+        <nav class="toc" aria-label="In this note">
+          <span class="toc__label">In this note</span>
+          <ol>
+            <li><a href="#clusters">Four application clusters</a></li>
+            <li><a href="#reviews">What the reviews agree on</a></li>
+            <li><a href="#examples">Supply chain and precision farming</a></li>
+            <li><a href="#evidence">Simulation is not deployment</a></li>
+            <li><a href="#start">Where to start</a></li>
+            <li><a href="#reading">Further reading</a></li>
+          </ol>
+        </nav>
+        <div class="aside-card">
+          <strong>About these notes</strong>
+          <p>Synthesis notes built from the public bibliography. Corrections and counterexamples are welcome.</p>
+          <a class="btn btn-ghost btn-sm" href="../notes.html">All field notes →</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html" aria-label="Quantum Notes — home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="3.2" fill="#38e8ff"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(-28 20 20)" stroke="#38e8ff" stroke-width="1.3" opacity=".9"/>
+              <ellipse cx="20" cy="20" rx="16" ry="6.5" transform="rotate(48 20 20)" stroke="#8b5cf6" stroke-width="1.3" opacity=".8"/>
+              <circle cx="32.2" cy="12.4" r="1.8" fill="#8b5cf6"/>
+            </svg>
+            <span class="brand-text">Quantum <span>Notes</span></span>
+          </a>
+          <p>An independent, public research notebook on quantum information science. Written to be read by anyone who is curious.</p>
+          <span class="footer-status"><span class="dot" aria-hidden="true"></span> Notes updated irregularly</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="../research.html">Research themes</a></li>
+            <li><a href="../notes.html">Field notes</a></li>
+            <li><a href="../publications.html">Publications</a></li>
+            <li><a href="../providers.html">Quantum providers</a></li>
+            <li><a href="../about.html">About this site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Topics</h3>
+          <ul>
+            <li><a href="../research.html#error-correction">Error correction</a></li>
+            <li><a href="../research.html#hardware">Superconducting qubits</a></li>
+            <li><a href="../research.html#photonics">Photonics</a></li>
+            <li><a href="../research.html#sensing">Quantum sensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> Quantum Notes by Rizal.</p>
+        <p class="credit">Built with plain HTML · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
