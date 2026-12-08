@@ -156,6 +156,7 @@ Remember: files inside `notes/` must link to root pages with `../` (for example
 ├── js/main.js                 # Nav, canvas, filters, search, copy, progress
 ├── assets/
 │   ├── favicon.svg
+│   ├── avatar.jpg             # GitHub profile photo
 │   ├── og-image.png           # 1200×630 social preview
 │   └── fonts/                 # Self-hosted Inter + Space Grotesk (OFL 1.1)
 ├── sitemap.xml
